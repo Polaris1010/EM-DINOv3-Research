@@ -1,0 +1,201 @@
+{
+  "protocol.json": {
+    "train": [
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_high_c1",
+        "zarr": "data/muller21/high_c1.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_high_c3",
+        "zarr": "data/muller21/high_c3.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_low_c1",
+        "zarr": "data/muller21/low_c1.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_low_c2",
+        "zarr": "data/muller21/low_c2.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Jurkat",
+        "id": "openorganelle_jrc_jurkat-1_recon-1_test0",
+        "zarr": "data/openorganelle/jrc_jurkat-1_recon-1_test0.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Macro",
+        "id": "openorganelle_jrc_macrophage-2_recon-1_test0",
+        "zarr": "data/openorganelle/jrc_macrophage-2_recon-1_test0.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Mossy",
+        "id": "han24_neg0",
+        "zarr": "data/han24/neg0.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Mossy",
+        "id": "han24_pos0",
+        "zarr": "data/han24/pos0.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Mossy",
+        "id": "han24_pos2",
+        "zarr": "data/han24/pos2.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Podo",
+        "id": "openorganelle_jrc_mus-kidney_recon-1_test0",
+        "zarr": "data/openorganelle/jrc_mus-kidney_recon-1_test0.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Stem",
+        "id": "jiang25_vol1",
+        "zarr": "data/jiang25/vol1.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Sperm",
+        "id": "kunduri22_train01",
+        "zarr": "data/kunduri22/train01.zarr",
+        "split": "train"
+      },
+      {
+        "me2": "ME2-Sperm",
+        "id": "kunduri22_train02",
+        "zarr": "data/kunduri22/train02.zarr",
+        "split": "train"
+      }
+    ],
+    "validation": {
+      "me2": "ME2-Stem",
+      "id": "jiang25_vol2",
+      "zarr": "data/jiang25/vol2.zarr",
+      "split": "val"
+    },
+    "test": [
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_high_c2",
+        "zarr": "data/muller21/high_c2.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_high_c4",
+        "zarr": "data/muller21/high_c4.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Beta",
+        "id": "muller21_low_c3",
+        "zarr": "data/muller21/low_c3.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Jurkat",
+        "id": "openorganelle_jrc_jurkat-1_recon-1_test1",
+        "zarr": "data/openorganelle/jrc_jurkat-1_recon-1_test1.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Macro",
+        "id": "openorganelle_jrc_macrophage-2_recon-1_test1",
+        "zarr": "data/openorganelle/jrc_macrophage-2_recon-1_test1.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Mossy",
+        "id": "han24_neg1",
+        "zarr": "data/han24/neg1.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Mossy",
+        "id": "han24_pos1",
+        "zarr": "data/han24/pos1.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Podo",
+        "id": "openorganelle_jrc_mus-kidney_recon-1_test1",
+        "zarr": "data/openorganelle/jrc_mus-kidney_recon-1_test1.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Stem",
+        "id": "jiang25_vol0",
+        "zarr": "data/jiang25/vol0.zarr",
+        "split": "test"
+      },
+      {
+        "me2": "ME2-Sperm",
+        "id": "kunduri22_test01",
+        "zarr": "data/kunduri22/test01.zarr",
+        "split": "test"
+      }
+    ],
+    "excluded_train_placeholder": {
+      "me2": "ME2-Pyra",
+      "id": "wei20_mitoEM-H",
+      "zarr": "data/wei20/mitoEM-H.zarr",
+      "split": "train",
+      "note": "ME2-Pyra = masked 512-crops (train) + held-out region (test) of this single volume; use regions once PyTC supports them"
+    },
+    "train_sampling": "uniform volume, uniform z and XY crop, reject fully invalid tiles, random flips",
+    "seed": 20261014,
+    "batch": 4,
+    "steps": 40000,
+    "encoder_sha256": "a5e4d0fcc804ed21db23b1e70292b9b89fe4722cac16c369d6e4711f8f4f1260"
+  },
+  "trained.json": {
+    "arm": "panoptic",
+    "gpu": 0,
+    "batch": 4,
+    "seed": 20261014,
+    "exposures": 160000,
+    "steps_planned": 40000,
+    "prefix_draw_sha256": "b890bda116bc2ca739f85682b7f5a2b229b5ffb2f0380eebba68a00c5d6abb61",
+    "head_init_sha256": "3d8656800909ad9ec89074eb89afc4d12e32be5c36c7fc1a08d670114dd8cc87",
+    "training_image_count": 6167,
+    "lr": 0.0001,
+    "projected_40k_seconds": 7120.449196023401,
+    "step": 40000,
+    "seconds": 6634.2636528869625,
+    "loss": 1.0962861776351929,
+    "peak_allocated": 2069554176,
+    "peak_reserved": 2252341248,
+    "loss_components": {
+      "fg": 0.15590442717075348,
+      "heatmap": 0.0013496172614395618,
+      "offset": 2.4837493896484375
+    },
+    "frozen_encoder_verified": true,
+    "headroom_bytes": 22638559232,
+    "weights_sha256": "32c74b5c80c69ca8910626171a63c1ecffa1c1e0c2a33bb89dce369dd3160faf",
+    "exposure_equivalent_epochs": 25.944543538187126
+  },
+  "locked.json": {
+    "params": [
+      0.55,
+      0.2,
+      32
+    ],
+    "validation": "jiang25_vol2",
+    "n": 100,
+    "weights_sha256": "32c74b5c80c69ca8910626171a63c1ecffa1c1e0c2a33bb89dce369dd3160faf"
+  }
+}

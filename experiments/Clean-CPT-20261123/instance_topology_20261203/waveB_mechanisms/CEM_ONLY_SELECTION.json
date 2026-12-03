@@ -1,0 +1,51 @@
+{
+  "ranked": [
+    {
+      "arm": "Exp3A_HeadDB_BoundaryFlow",
+      "mechanism": "Exp3A_HeadDB_BoundaryFlow",
+      "macro_pq": 0.6281996731143018,
+      "macro_ap75": 0.49396924620018423
+    },
+    {
+      "arm": "Exp4A_LoRA_Top4_HeadD_C1",
+      "mechanism": "Exp4A",
+      "macro_pq": 0.6081727901457209,
+      "macro_ap75": 0.46966647876897605
+    },
+    {
+      "arm": "Exp3B_HeadE_FlowMetricRAG",
+      "mechanism": "Exp3B_HeadE_FlowMetricRAG",
+      "macro_pq": 0.6080016199603393,
+      "macro_ap75": 0.46076692702348176
+    },
+    {
+      "arm": "Exp4B_Context2p5D_HeadD",
+      "mechanism": "Exp4B_Context2p5D_HeadD",
+      "macro_pq": 0.6068426111079206,
+      "macro_ap75": 0.4660763954320888
+    },
+    {
+      "arm": "Exp4A_LoRA_Top4_HeadD_C0",
+      "mechanism": "Exp4A",
+      "macro_pq": 0.6063077468197433,
+      "macro_ap75": 0.46756203034104893
+    },
+    {
+      "arm": "Exp2C_DualFOV_HeadD",
+      "mechanism": "Exp2C_DualFOV_HeadD",
+      "macro_pq": 0.5976976782219048,
+      "macro_ap75": 0.460278752344585
+    },
+    {
+      "arm": "Exp2B_RoPE512_HeadD",
+      "mechanism": "Exp2B_RoPE512_HeadD",
+      "macro_pq": 0.5648501445041059,
+      "macro_ap75": 0.42325662249453166
+    }
+  ],
+  "selected": [
+    "Exp3A_HeadDB_BoundaryFlow",
+    "Exp4A_LoRA_Top4_HeadD_C1"
+  ],
+  "score": "equal weight MB-1 seven group PQ and ME2 10-volume PQ; AP75 tie-break"
+}

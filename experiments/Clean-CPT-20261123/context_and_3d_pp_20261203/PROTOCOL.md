@@ -1,0 +1,13 @@
+# Frozen Context and 3D postprocessing
+
+Repository history was searched for `context_baseline`, `segmentation_tracking`, `Context2p5D`, `Mask2Former`, and `UPerNet`. The matching in-domain model is Wave B Exp4B 2.5D. The Clean-C0 result is reused and Clean-C1 is reproduced using the same Head D training code and joint supervision. Postprocessing uses the four original C0 Head C/D checkpoints and inherited thresholds.
+
+The [official Meta notebook](https://github.com/facebookresearch/dinov3/blob/main/notebooks/segmentation_tracking.ipynb) uses cosine similarity, a circular neighbourhood of radius 12 patches, top-5 neighbours with ties, and softmax temperature 0.2. The EM adaptation uses native XY and patch-aligned overlapping crops. It converts GT to binary patch probabilities and scores foreground or connected components on non-prompt frames. The first-frame mode keeps the first annotated frame plus the previous seven predictions. The sparse modes restart their queue at each supplied GT frame. Head D self-bootstrap propagates the previous three raw Head D probabilities, then blends the result with the current map.
+
+PP0 is native Gaussian sliding-window inference with stride 120. PP1 smooths foreground and offsets or flow in z. PP2 adds cross-axis foreground evidence and retains native XY instance vectors. It reports both orthogonal policy variants. PP3 links PP1 instances using native neighbouring overlap and frozen-token cosine, then removes single-layer and low-volume components. Multiple fragments can share a 3D ID when links to a common adjacent instance pass both gates. PP4 adds the frozen-context queue to PP1 and uses the same head's instance vectors.
+
+Lucchi++ uses the source dataset's 5 nm isotropic voxel size. For other volumes, a missing axis spacing stays unknown and excludes the volume from PP2-iso. PP2-all still evaluates those volumes. [EPFL source dataset](https://www.epfl.ch/labs/cvlab/data/data-em/)
+
+Only the ME2 validation volume is used for model-specific alpha, orthogonal probability weight and linking thresholds. CEM-val has no adjacent frames and remains the source of historical CEM-only postprocessing locks. All existing Panoptic and Cellpose thresholds are loaded from the original receipts and digest-checked.
+
+MB-1 reports six volumes, with TEM-100 separately retained in its historical 2D mode. ME2 reports 10 volumes, 11 volumes with Pyra, and eight equal-weight subsets. Han24 and Pyra use the same validity masks as the previous full-volume evaluations. Two-dimensional instance metrics use the historical scorer. Three-dimensional metrics use native label identities and sparse voxel-overlap matching at the registered thresholds. Native volumes remain server-side.

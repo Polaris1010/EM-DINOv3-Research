@@ -47,3 +47,12 @@
 | Pilot A、A2、B、C | [A](https://github.com/Polaris1010/EM-DINOv3-Research/tree/codex/feature-mechanism-pilot-a) · [A2](https://github.com/Polaris1010/EM-DINOv3-Research/tree/codex/pilot-a2-readout-calibration) · [B](https://github.com/Polaris1010/EM-DINOv3-Research/tree/codex/pilot-b-results-public) · [C 45k](https://github.com/Polaris1010/EM-DINOv3-Research/tree/codex/pilot-c2-paired-45k) · [C 100k](https://github.com/Polaris1010/EM-DINOv3-Research/tree/codex/pilot-c-paired-100k) · [C 100k 研究建议](https://github.com/Polaris1010/EM-DINOv3-Research/tree/codex/pilot-c-100k-recommendation) |
 
 审阅时按数据划分、监督预算、seed、窗口尺寸和语义/实例口径对齐。MB-1 已参与开发诊断，HQ-5nm 的前景比例为描述性统计。CEM/Mix 的 batch 4 多 seed 原始评价文件中，seed 20261015 有八组，seed 20261016 可核对到三组 CEM-only Primus。其他 seed 20261016 组合在本次归档中缺少评价文件。大型权重、原始显微图像和运行缓存保留在原实验存储中。
+
+## 12 月 3 日 Clean-CPT 归档
+
+- [本轮状态与交接](work_logs/20261203_01_clean_cpt_results_archive.md)
+- [Wave B 联合评测](../experiments/Clean-CPT-20261123/instance_topology_20261203/waveB_mechanisms/WAVEB_COMPARISON_SUMMARY.md)
+- [Batch × Steps 消融](../experiments/Clean-CPT-20261123/ablation_batch_steps_20261203/ABLATION_BATCH_STEPS_SUMMARY.md)
+- [Context 与 3D 后处理快照](../experiments/Clean-CPT-20261123/context_and_3d_pp_20261203/CONTEXT_AND_3DPP_SUMMARY.md)
+- [Wave 2 三 seed](../experiments/Clean-CPT-20261123/eval_wave2_3seed/THREE_SEED_MAIN_TABLE_SUMMARY.md)
+- [Frontier 基线与 Pyra 补测](../experiments/Clean-CPT-20261123/frontier_baselines_20261202/FRONTIER_BASELINES_SUMMARY.md)

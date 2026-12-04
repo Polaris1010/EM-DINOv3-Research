@@ -53,6 +53,11 @@
 - [本轮状态与交接](work_logs/20261203_01_clean_cpt_results_archive.md)
 - [Wave B 联合评测](../experiments/Clean-CPT-20261123/instance_topology_20261203/waveB_mechanisms/WAVEB_COMPARISON_SUMMARY.md)
 - [Batch × Steps 消融](../experiments/Clean-CPT-20261123/ablation_batch_steps_20261203/ABLATION_BATCH_STEPS_SUMMARY.md)
-- [Context 与 3D 后处理快照](../experiments/Clean-CPT-20261123/context_and_3d_pp_20261203/CONTEXT_AND_3DPP_SUMMARY.md)
+- [Context 与 3D 后处理终表](../experiments/Clean-CPT-20261123/context_and_3d_pp_20261203/CONTEXT_AND_3DPP_SUMMARY.md)
 - [Wave 2 三 seed](../experiments/Clean-CPT-20261123/eval_wave2_3seed/THREE_SEED_MAIN_TABLE_SUMMARY.md)
 - [Frontier 基线与 Pyra 补测](../experiments/Clean-CPT-20261123/frontier_baselines_20261202/FRONTIER_BASELINES_SUMMARY.md)
+
+## 12 月 4 日 R2 与官方 MitoNet 3D 终表
+
+- [R2 第一阶段总报告](../experiments/Clean-CPT-20261123/r2_survival_20261203/R2_SURVIVAL_PHASE1_SUMMARY.md)
+- [官方 MitoNet-v1 3D 终表](../experiments/Clean-CPT-20261123/context_and_3d_pp_20261203/MITONET_OFFICIAL_3D_FINAL.md)

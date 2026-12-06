@@ -1,0 +1,10 @@
+{
+  "base": [
+    0.1,
+    0.5,
+    128
+  ],
+  "z_filter": "middle_heavy",
+  "validation": "jiang25_vol2",
+  "source": "Clean-C0 historical Joint Head D PP3 lock"
+}

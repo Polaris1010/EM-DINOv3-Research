@@ -1,0 +1,67 @@
+{
+  "base": [
+    0.1,
+    0.5,
+    128
+  ],
+  "z_filter": "middle_heavy",
+  "validation": "jiang25_vol2",
+  "source": "Clean-C0 historical Joint Head D PP3 lock",
+  "gap_iou": 0.15,
+  "gap_boundary": 0.5,
+  "val": "jiang25_vol2",
+  "grid": [
+    {
+      "gap_iou": 0.15,
+      "gap_boundary": 0.35,
+      "bridges": 24,
+      "scored_planes": 100,
+      "gt_instances": 719,
+      "pred_instances": 1445,
+      "Dice3D": 0.9091463146624096,
+      "PQ3D": 0.4661573119654067,
+      "AP50_3D": 0.3809827696234844,
+      "AP75_3D": 0.30676328502415456,
+      "MAE3D": 726
+    },
+    {
+      "gap_iou": 0.15,
+      "gap_boundary": 0.5,
+      "bridges": 29,
+      "scored_planes": 100,
+      "gt_instances": 719,
+      "pred_instances": 1441,
+      "Dice3D": 0.9091463146624096,
+      "PQ3D": 0.4670051815647153,
+      "AP50_3D": 0.381957773512476,
+      "AP75_3D": 0.3075060532687651,
+      "MAE3D": 722
+    },
+    {
+      "gap_iou": 0.25,
+      "gap_boundary": 0.35,
+      "bridges": 16,
+      "scored_planes": 100,
+      "gt_instances": 719,
+      "pred_instances": 1452,
+      "Dice3D": 0.9091494715368591,
+      "PQ3D": 0.4648148089926135,
+      "AP50_3D": 0.3792884371029225,
+      "AP75_3D": 0.3062575210589651,
+      "MAE3D": 733
+    },
+    {
+      "gap_iou": 0.25,
+      "gap_boundary": 0.5,
+      "bridges": 19,
+      "scored_planes": 100,
+      "gt_instances": 719,
+      "pred_instances": 1450,
+      "Dice3D": 0.9091494715368591,
+      "PQ3D": 0.46524340724894603,
+      "AP50_3D": 0.3797709923664122,
+      "AP75_3D": 0.3066265060240964,
+      "MAE3D": 731
+    }
+  ]
+}

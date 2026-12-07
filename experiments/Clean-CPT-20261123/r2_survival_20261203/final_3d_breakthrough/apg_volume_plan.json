@@ -1,0 +1,222 @@
+[
+  {
+    "volume": "me2-pyra_test01",
+    "shape": [
+      500,
+      4096,
+      4096
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 63744,
+    "estimated_seconds": 114660.08022283902
+  },
+  {
+    "volume": "muller21_high_c4",
+    "shape": [
+      1022,
+      545,
+      1082
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 12252,
+    "estimated_seconds": 22038.39267837324
+  },
+  {
+    "volume": "han24_pos1",
+    "shape": [
+      371,
+      1640,
+      1632
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 11824,
+    "estimated_seconds": 21268.523916836857
+  },
+  {
+    "volume": "muller21_high_c2",
+    "shape": [
+      1043,
+      606,
+      870
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 8332,
+    "estimated_seconds": 14987.25822691853
+  },
+  {
+    "volume": "muller21_low_c3",
+    "shape": [
+      912,
+      705,
+      880
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 7280,
+    "estimated_seconds": 13094.963981273031
+  },
+  {
+    "volume": "han24_neg1",
+    "shape": [
+      374,
+      1110,
+      1056
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 6714,
+    "estimated_seconds": 12076.866506904826
+  },
+  {
+    "volume": "kunduri22_test01",
+    "shape": [
+      512,
+      1024,
+      1024
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 4080,
+    "estimated_seconds": 7338.935857636534
+  },
+  {
+    "volume": "openorganelle_jrc_jurkat-1_recon-1_test1",
+    "shape": [
+      256,
+      1024,
+      1024
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 2032,
+    "estimated_seconds": 3655.0778585091757
+  },
+  {
+    "volume": "openorganelle_jrc_macrophage-2_recon-1_test1",
+    "shape": [
+      256,
+      1024,
+      1024
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 2032,
+    "estimated_seconds": 3655.0778585091757
+  },
+  {
+    "volume": "openorganelle_jrc_mus-kidney_recon-1_test1",
+    "shape": [
+      256,
+      1024,
+      1024
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 2032,
+    "estimated_seconds": 3655.0778585091757
+  },
+  {
+    "volume": "jiang25_vol0",
+    "shape": [
+      100,
+      1000,
+      1000
+    ],
+    "tile_shape": [
+      4,
+      512,
+      512
+    ],
+    "halo": [
+      2,
+      128,
+      128
+    ],
+    "effective_frames": 784,
+    "estimated_seconds": 1410.2268902909418
+  }
+]

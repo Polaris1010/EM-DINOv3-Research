@@ -1,0 +1,18 @@
+{
+ "START_HERE.md": "eb5c8254d2a88d97389f5e26cb16552a6d1f16cb8de1f55d8e58681b5ca520bf",
+ "AGENTS.md": "40f4943dae095dc75ad340a8bd70d5000950aba311db572eab3d6558da870394",
+ "docs/PROJECT_STATE.md": "f2d4fb6f8ede53c80fa79e549c25485dfb946d930ded163f6bfc6c6ee9d64fa4",
+ "docs/NEW_WINDOW_HANDOFF.md": "8171c0914233fdceea7f29e395955dfca65600ec284e4e4d743ed7709ddf5a1a",
+ "docs/ARGON_RESULTS_INDEX.md": "014b98f4f6b66dfe6e7620394d1699d6f340cae5d62e7170f35f25b1488ccd7d",
+ "docs/MV4C_input_provenance_report.md": "3ab206fe447eea3ca05d4b5ac7f91e54394c44aca7877c944c014b7342d56d22",
+ "experiments/registry.yaml": "04e355f5505d6408929124235e338a4004b12914efa4a874e8e8a0f437f62e05",
+ "experiments/Clean-CPT-20261123/RECIPE_AUDIT.md": "97019e35bab2b16bf426abd44576ff7d9dd28bef808288442cb8adc83fd36aef",
+ "experiments/Decoder-Cavity-Instance/followup_ablation/FOLLOWUP_SUMMARY.md": "3c0b08b0a3f2e33817e31821ad7dbc82966a39e53a7faf6e4bc0e7eff90e6b68",
+ "experiments/Clean-CPT-20261123/context_and_3d_pp_20261203/MITONET_OFFICIAL_3D_FINAL.md": "f313bf63c426b85c5a56646d99355017cfdbfdced70d3bc13542c2ef5ea6a631",
+ "experiments/Clean-CPT-20261123/r2_survival_20261203/ME2_SSL_OVERLAP_AUDIT.md": "ad6e517f2ac6134a9afe7b4d9793e60a94f789441f12b78e60087cfab00e867e",
+ "experiments/Clean-CPT-20261123/r2_survival_20261203/STEP_A_EXP3A_DECOUPLING.md": "5c73e3bcd3f581954a1b3b838a864be0aac08f3cc9aec80772ce9958bc024bec",
+ "experiments/Clean-CPT-20261123/r2_survival_20261203/STEP_B_3SEED_AND_CEMONLY.md": "f54f6f829231f0c2ba51aae05a7f41564cef705d985e0df2508dac4c53f67ecb",
+ "experiments/Clean-CPT-20261123/r2_survival_20261203/STEP_D_MASTER_TABLE_2D.md": "935911801b5f7d8ad8e965b1475bc502c6250a18a4b6f8796208b5bc3721a09e",
+ "experiments/Clean-CPT-20261123/r2_survival_20261203/final_3d_breakthrough/FINAL_3D_BREAKTHROUGH_SUMMARY.md": "921f6fd476e8e9a353e73c9ea139b40344fd89043fd8fbdeeaaff117d282902c",
+ "experiments/Clean-CPT-20261123/r2_survival_20261203/final_3d_unification/FINAL_3D_UNIFICATION_SUMMARY.md": "46086a611d5143a6019b6d07875d0b57d90aaddc590692000f911cd1c554297e"
+}

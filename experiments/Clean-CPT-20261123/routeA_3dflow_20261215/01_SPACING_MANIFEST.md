@@ -1,0 +1,33 @@
+# ZYX nm | provisional metadata
+
+- muller21_high_c1 (train) [16.0, 16.0, 16.0] verified=True
+- muller21_high_c3 (train) [16.0, 16.0, 16.0] verified=True
+- muller21_low_c1 (train) [16.0, 16.0, 16.0] verified=True
+- muller21_low_c2 (train) [16.0, 16.0, 16.0] verified=True
+- muller21_high_c2 (test) [16.0, 16.0, 16.0] verified=True
+- muller21_high_c4 (test) [16.0, 16.0, 16.0] verified=True
+- muller21_low_c3 (test) [16.0, 16.0, 16.0] verified=True
+- openorganelle_jrc_jurkat-1_recon-1_test0 (train) [8.0, 8.0, 8.0] verified=True
+- openorganelle_jrc_jurkat-1_recon-1_test1 (test) [8.0, 8.0, 8.0] verified=True
+- openorganelle_jrc_macrophage-2_recon-1_test0 (train) [8.0, 8.0, 8.0] verified=True
+- openorganelle_jrc_macrophage-2_recon-1_test1 (test) [8.0, 8.0, 8.0] verified=True
+- han24_neg0 (train) [30.0, 8.0, 8.0] verified=False
+- han24_pos0 (train) [30.0, 8.0, 8.0] verified=False
+- han24_pos2 (train) [30.0, 8.0, 8.0] verified=False
+- han24_neg1 (test) [30.0, 8.0, 8.0] verified=False
+- han24_pos1 (test) [30.0, 8.0, 8.0] verified=False
+- openorganelle_jrc_mus-kidney_recon-1_test0 (train) [8.0, 8.0, 8.0] verified=True
+- openorganelle_jrc_mus-kidney_recon-1_test1 (test) [8.0, 8.0, 8.0] verified=True
+- jiang25_vol1 (train) [40.0, 15.0, 15.0] verified=False
+- jiang25_vol2 (val) [40.0, 15.0, 15.0] verified=False
+- jiang25_vol0 (test) [40.0, 15.0, 15.0] verified=False
+- kunduri22_train01 (train) [16.0, 16.0, 16.0] verified=True
+- kunduri22_train02 (train) [16.0, 16.0, 16.0] verified=True
+- kunduri22_test01 (test) [16.0, 16.0, 16.0] verified=True
+- c_elegans (test) (24, 24, 24) verified=False
+- fly_brain (test) (12, 12, 12) verified=False
+- glycolytic_muscle (test) (18, 18, 18) verified=False
+- hela_cell (test) (15, 15, 15) verified=False
+- lucchi_pp (test) (5, 5, 5) verified=False
+- salivary_gland (test) (15, 15, 15) verified=False
+- ME2-Pyra (test) None verified=False

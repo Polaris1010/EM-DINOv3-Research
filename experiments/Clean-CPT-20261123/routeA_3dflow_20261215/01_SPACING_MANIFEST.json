@@ -1,0 +1,828 @@
+[
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_high_c1",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   1097,
+   699,
+   760
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/high_c1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   1097,
+   699,
+   760
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_high_c3",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   1023,
+   676,
+   845
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/high_c3.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   1023,
+   676,
+   845
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_low_c1",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   906,
+   694,
+   725
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/low_c1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   906,
+   694,
+   725
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_low_c2",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   853,
+   758,
+   958
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/low_c2.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   853,
+   758,
+   958
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_high_c2",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   1043,
+   606,
+   870
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/high_c2.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   1043,
+   606,
+   870
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_high_c4",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   1022,
+   545,
+   1082
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/high_c4.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   1022,
+   545,
+   1082
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "muller21_low_c3",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   912,
+   705,
+   880
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/muller21/low_c3.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   912,
+   705,
+   880
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "openorganelle_jrc_jurkat-1_recon-1_test0",
+  "split": "train",
+  "acquisition_id": "openorganelle_jrc_jurkat-1_recon-1",
+  "spacing_zyx_nm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/openorganelle/jrc_jurkat-1_recon-1_test0.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "openorganelle_jrc_jurkat-1_recon-1_test1",
+  "split": "test",
+  "acquisition_id": "openorganelle_jrc_jurkat-1_recon-1",
+  "spacing_zyx_nm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/openorganelle/jrc_jurkat-1_recon-1_test1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "openorganelle_jrc_macrophage-2_recon-1_test0",
+  "split": "train",
+  "acquisition_id": "openorganelle_jrc_macrophage-2_recon-1",
+  "spacing_zyx_nm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/openorganelle/jrc_macrophage-2_recon-1_test0.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "openorganelle_jrc_macrophage-2_recon-1_test1",
+  "split": "test",
+  "acquisition_id": "openorganelle_jrc_macrophage-2_recon-1",
+  "spacing_zyx_nm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/openorganelle/jrc_macrophage-2_recon-1_test1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "han24_neg0",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   30.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   265,
+   1204,
+   1204
+  ],
+  "valid_mask": "mask",
+  "verified": false,
+  "zarr": "data/han24/neg0.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   265,
+   1204,
+   1204
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "han24_pos0",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   30.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   362,
+   1756,
+   1650
+  ],
+  "valid_mask": "mask",
+  "verified": false,
+  "zarr": "data/han24/pos0.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   362,
+   1756,
+   1650
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "han24_pos2",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   30.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   281,
+   1343,
+   1243
+  ],
+  "valid_mask": "mask",
+  "verified": false,
+  "zarr": "data/han24/pos2.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   281,
+   1343,
+   1243
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "han24_neg1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   30.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   374,
+   1110,
+   1056
+  ],
+  "valid_mask": "mask",
+  "verified": false,
+  "zarr": "data/han24/neg1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   374,
+   1110,
+   1056
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "han24_pos1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   30.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   371,
+   1640,
+   1632
+  ],
+  "valid_mask": "mask",
+  "verified": false,
+  "zarr": "data/han24/pos1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   371,
+   1640,
+   1632
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "openorganelle_jrc_mus-kidney_recon-1_test0",
+  "split": "train",
+  "acquisition_id": "openorganelle_jrc_mus-kidney_recon-1",
+  "spacing_zyx_nm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/openorganelle/jrc_mus-kidney_recon-1_test0.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "openorganelle_jrc_mus-kidney_recon-1_test1",
+  "split": "test",
+  "acquisition_id": "openorganelle_jrc_mus-kidney_recon-1",
+  "spacing_zyx_nm": [
+   8.0,
+   8.0,
+   8.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/openorganelle/jrc_mus-kidney_recon-1_test1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "jiang25_vol1",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   40.0,
+   15.0,
+   15.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   100,
+   1000,
+   1000
+  ],
+  "valid_mask": null,
+  "verified": false,
+  "zarr": "data/jiang25/vol1.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   100,
+   1000,
+   1000
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "jiang25_vol2",
+  "split": "val",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   40.0,
+   15.0,
+   15.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   100,
+   1000,
+   1000
+  ],
+  "valid_mask": null,
+  "verified": false,
+  "zarr": "data/jiang25/vol2.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   100,
+   1000,
+   1000
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "jiang25_vol0",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   40.0,
+   15.0,
+   15.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   100,
+   1000,
+   1000
+  ],
+  "valid_mask": null,
+  "verified": false,
+  "zarr": "data/jiang25/vol0.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   100,
+   1000,
+   1000
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "kunduri22_train01",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   384,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/kunduri22/train01.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   384,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "kunduri22_train02",
+  "split": "train",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   128,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/kunduri22/train02.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   128,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "dataset": "ME2",
+  "volume_id": "kunduri22_test01",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   16.0,
+   16.0,
+   16.0
+  ],
+  "source": "Zarr mitoverse.voxel_nm XYZ; shape_zyx",
+  "native_shape": [
+   512,
+   1024,
+   1024
+  ],
+  "valid_mask": null,
+  "verified": true,
+  "zarr": "data/kunduri22/test01.zarr",
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   512,
+   1024,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "c_elegans",
+  "dataset": "MB1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   24,
+   24,
+   24
+  ],
+  "native_shape": [
+   256,
+   256,
+   256
+  ],
+  "source": "3B spacing used; TIFF Z provenance under review",
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   256,
+   256
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "fly_brain",
+  "dataset": "MB1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   12,
+   12,
+   12
+  ],
+  "native_shape": [
+   256,
+   255,
+   255
+  ],
+  "source": "3B spacing used; TIFF Z provenance under review",
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   255,
+   255
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "glycolytic_muscle",
+  "dataset": "MB1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   18,
+   18,
+   18
+  ],
+  "native_shape": [
+   302,
+   383,
+   765
+  ],
+  "source": "3B spacing used; TIFF Z provenance under review",
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   302,
+   383,
+   765
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "hela_cell",
+  "dataset": "MB1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   15,
+   15,
+   15
+  ],
+  "native_shape": [
+   256,
+   256,
+   256
+  ],
+  "source": "3B spacing used; TIFF Z provenance under review",
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   256,
+   256,
+   256
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "lucchi_pp",
+  "dataset": "MB1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   5,
+   5,
+   5
+  ],
+  "native_shape": [
+   165,
+   768,
+   1024
+  ],
+  "source": "3B spacing used; TIFF Z provenance under review",
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   165,
+   768,
+   1024
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "salivary_gland",
+  "dataset": "MB1",
+  "split": "test",
+  "acquisition_id": null,
+  "spacing_zyx_nm": [
+   15,
+   15,
+   15
+  ],
+  "native_shape": [
+   1260,
+   1081,
+   1200
+  ],
+  "source": "3B spacing used; TIFF Z provenance under review",
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   1260,
+   1081,
+   1200
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ },
+ {
+  "volume_id": "ME2-Pyra",
+  "dataset": "ME2",
+  "split": "test",
+  "native_shape": [
+   500,
+   4096,
+   4096
+  ],
+  "source": "Pyra backfill, independent test ROI metadata pending",
+  "spacing_zyx_nm": null,
+  "acquisition_id": null,
+  "verified": false,
+  "valid_mask": null,
+  "axis_order": "ZYX",
+  "evaluated_shape": [
+   500,
+   4096,
+   4096
+  ],
+  "resampling_history": "native grid; prior conversions unverified"
+ }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "train": [
+      "muller21_high_c3",
+      "muller21_low_c1",
+      "muller21_low_c2",
+      "openorganelle_jrc_jurkat-1_recon-1_test0",
+      "openorganelle_jrc_macrophage-2_recon-1_test0",
+      "han24_neg0",
+      "han24_pos0",
+      "han24_pos2",
+      "openorganelle_jrc_mus-kidney_recon-1_test0",
+      "jiang25_vol1",
+      "kunduri22_train01",
+      "kunduri22_train02"
+    ],
+    "val": [
+      "jiang25_vol2",
+      "muller21_high_c1"
+    ]
+  }
+]

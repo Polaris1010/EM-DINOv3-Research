@@ -1,0 +1,15 @@
+volume,role,shape_zyx,dtype,label_dtype,native_voxel_metadata,zyx_nm,verified_spacing,has_validity_mask,sample_valid
+muller21_high_c3,train,"(1023, 676, 845)",uint8,uint16,"[16.0, 16.0, 16.0]","[16.0, 16.0, 16.0]",True,False,
+muller21_low_c1,train,"(906, 694, 725)",uint8,uint16,"[16.0, 16.0, 16.0]","[16.0, 16.0, 16.0]",True,False,
+muller21_low_c2,train,"(853, 758, 958)",uint8,uint16,"[16.0, 16.0, 16.0]","[16.0, 16.0, 16.0]",True,False,
+openorganelle_jrc_jurkat-1_recon-1_test0,train,"(256, 1024, 1024)",uint8,uint16,"[8.0, 8.0, 8.0]","[8.0, 8.0, 8.0]",True,False,
+openorganelle_jrc_macrophage-2_recon-1_test0,train,"(256, 1024, 1024)",uint8,uint16,"[8.0, 8.0, 8.0]","[8.0, 8.0, 8.0]",True,False,
+han24_neg0,train,"(265, 1204, 1204)",uint8,uint16,"[8.0, 8.0, 30.0]",,False,True,0
+han24_pos0,train,"(362, 1756, 1650)",uint8,uint16,"[8.0, 8.0, 30.0]",,False,True,4096
+han24_pos2,train,"(281, 1343, 1243)",uint8,uint16,"[8.0, 8.0, 30.0]",,False,True,0
+openorganelle_jrc_mus-kidney_recon-1_test0,train,"(256, 1024, 1024)",uint8,uint16,"[8.0, 8.0, 8.0]","[8.0, 8.0, 8.0]",True,False,
+jiang25_vol1,train,"(100, 1000, 1000)",uint8,uint16,"[15.0, 15.0, 40.0]",,False,False,
+kunduri22_train01,train,"(384, 1024, 1024)",uint8,uint16,"[16.0, 16.0, 16.0]","[16.0, 16.0, 16.0]",True,False,
+kunduri22_train02,train,"(128, 1024, 1024)",uint8,uint16,"[16.0, 16.0, 16.0]","[16.0, 16.0, 16.0]",True,False,
+jiang25_vol2,val,"(100, 1000, 1000)",uint8,uint16,"[15.0, 15.0, 40.0]",,False,False,
+muller21_high_c1,val,"(1097, 699, 760)",uint8,uint16,"[16.0, 16.0, 16.0]","[16.0, 16.0, 16.0]",True,False,

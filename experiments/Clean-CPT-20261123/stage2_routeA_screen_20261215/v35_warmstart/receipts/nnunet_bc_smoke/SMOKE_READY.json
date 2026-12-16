@@ -1,0 +1,13 @@
+{
+  "updates": 2,
+  "validation_iterations": 1,
+  "train": 12,
+  "val": 2,
+  "peak_gib": 0.6258492469787598,
+  "spacing_units": "mm in NIfTI, nm in cases.json",
+  "patch_size": [
+    24,
+    96,
+    96
+  ]
+}

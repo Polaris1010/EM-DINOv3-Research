@@ -1,0 +1,352 @@
+[
+  {
+    "case": "muller21_high_c3",
+    "role": "train",
+    "spacing_zyx_nm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      499,
+      317,
+      645
+    ],
+    "hist": [
+      153459,
+      43643,
+      24082,
+      0
+    ]
+  },
+  {
+    "case": "muller21_low_c1",
+    "role": "train",
+    "spacing_zyx_nm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      667,
+      233,
+      246
+    ],
+    "hist": [
+      159925,
+      34014,
+      27245,
+      0
+    ]
+  },
+  {
+    "case": "muller21_low_c2",
+    "role": "train",
+    "spacing_zyx_nm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      414,
+      280,
+      833
+    ],
+    "hist": [
+      153119,
+      38893,
+      29172,
+      0
+    ]
+  },
+  {
+    "case": "openorganelle_jrc_jurkat-1_recon-1_test0",
+    "role": "train",
+    "spacing_zyx_nm": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      116,
+      844,
+      190
+    ],
+    "hist": [
+      120735,
+      70404,
+      30045,
+      0
+    ]
+  },
+  {
+    "case": "openorganelle_jrc_macrophage-2_recon-1_test0",
+    "role": "train",
+    "spacing_zyx_nm": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      52,
+      174,
+      420
+    ],
+    "hist": [
+      111470,
+      71203,
+      38511,
+      0
+    ]
+  },
+  {
+    "case": "han24_neg0",
+    "role": "train",
+    "spacing_zyx_nm": [
+      30,
+      8,
+      8
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      120,
+      652,
+      774
+    ],
+    "hist": [
+      75243,
+      92635,
+      21983,
+      31323
+    ]
+  },
+  {
+    "case": "han24_pos0",
+    "role": "train",
+    "spacing_zyx_nm": [
+      30,
+      8,
+      8
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      78,
+      730,
+      879
+    ],
+    "hist": [
+      116135,
+      81153,
+      22498,
+      1398
+    ]
+  },
+  {
+    "case": "han24_pos2",
+    "role": "train",
+    "spacing_zyx_nm": [
+      30,
+      8,
+      8
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      198,
+      767,
+      908
+    ],
+    "hist": [
+      32133,
+      115742,
+      28498,
+      44811
+    ]
+  },
+  {
+    "case": "openorganelle_jrc_mus-kidney_recon-1_test0",
+    "role": "train",
+    "spacing_zyx_nm": [
+      8.0,
+      8.0,
+      8.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      180,
+      510,
+      388
+    ],
+    "hist": [
+      20106,
+      146216,
+      54862,
+      0
+    ]
+  },
+  {
+    "case": "jiang25_vol1",
+    "role": "train",
+    "spacing_zyx_nm": [
+      40,
+      15,
+      15
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      63,
+      585,
+      655
+    ],
+    "hist": [
+      154713,
+      36935,
+      29536,
+      0
+    ]
+  },
+  {
+    "case": "kunduri22_train01",
+    "role": "train",
+    "spacing_zyx_nm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      180,
+      322,
+      16
+    ],
+    "hist": [
+      11437,
+      171485,
+      38262,
+      0
+    ]
+  },
+  {
+    "case": "kunduri22_train02",
+    "role": "train",
+    "spacing_zyx_nm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      20,
+      196,
+      429
+    ],
+    "hist": [
+      6635,
+      187370,
+      27179,
+      0
+    ]
+  },
+  {
+    "case": "jiang25_vol2",
+    "role": "val",
+    "spacing_zyx_nm": [
+      40,
+      15,
+      15
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      63,
+      484,
+      363
+    ],
+    "hist": [
+      152437,
+      38550,
+      30197,
+      0
+    ]
+  },
+  {
+    "case": "muller21_high_c1",
+    "role": "val",
+    "spacing_zyx_nm": [
+      16.0,
+      16.0,
+      16.0
+    ],
+    "crop_zyx": [
+      24,
+      96,
+      96
+    ],
+    "start": [
+      536,
+      277,
+      474
+    ],
+    "hist": [
+      153007,
+      40743,
+      27434,
+      0
+    ]
+  }
+]

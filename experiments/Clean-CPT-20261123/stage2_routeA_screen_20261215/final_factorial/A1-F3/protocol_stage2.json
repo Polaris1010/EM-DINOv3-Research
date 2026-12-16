@@ -1,0 +1,63 @@
+{
+  "arm": "A1-F3",
+  "commit": "6311207",
+  "source_sha": "5258e96db213a4c3a225617ed5bcd18c9c6f49dc3b00f88d69e34875769cef23",
+  "seed": 20261015,
+  "encoder": "22c3104f954b15f1259c52ae969898034e8cae61469cf183bea3615b0b34d250",
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.98
+    ],
+    "weight_decay": 0.05,
+    "warmup_updates": 100,
+    "min_lr_multiplier": 0.1
+  },
+  "lr": 0.0001,
+  "train": {
+    "seed": 20261014,
+    "updates": 8000,
+    "effective_batch": 4,
+    "domain": "joint",
+    "draw_schedule": [
+      "cem",
+      "me2",
+      "cem",
+      "me2"
+    ],
+    "cem_manifest_sha": "84676170ae8b4e97840ffb2091251c243cbbd1e50318fcae11d11e6f79617ed1",
+    "me2_train_ids": [
+      "muller21_high_c3",
+      "muller21_low_c1",
+      "muller21_low_c2",
+      "openorganelle_jrc_jurkat-1_recon-1_test0",
+      "openorganelle_jrc_macrophage-2_recon-1_test0",
+      "han24_neg0",
+      "han24_pos0",
+      "han24_pos2",
+      "openorganelle_jrc_mus-kidney_recon-1_test0",
+      "jiang25_vol1",
+      "kunduri22_train01",
+      "kunduri22_train02"
+    ],
+    "num_train_planes": 25517
+  },
+  "val": [
+    "jiang25_vol2",
+    "muller21_high_c1"
+  ],
+  "pp3": [
+    0.1,
+    0.5,
+    128
+  ],
+  "flow": [
+    0.55,
+    200,
+    32
+  ],
+  "smoke": 200,
+  "reset": true,
+  "updates": 8000,
+  "postprocess": "native F3 6-neighbor contact targets; watershed fg=0.5 boundary=0.5; smoke only"
+}

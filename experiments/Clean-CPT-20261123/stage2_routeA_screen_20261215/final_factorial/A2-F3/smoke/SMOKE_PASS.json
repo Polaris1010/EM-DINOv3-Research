@@ -1,0 +1,1 @@
+{"step": 200, "seconds": 14.944108953000978, "loss": 3.488739848136902, "exposures": 800, "peak_gib": 1.6460027694702148, "reserved_gib": 1.82421875, "terms": {"foreground": 1.0349794626235962, "boundary": 1.0807874202728271, "boundary3d": 1.2412863969802856, "flow": 0.01659303344786167}, "frozen_weights_verified": true}

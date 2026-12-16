@@ -1,0 +1,3 @@
+# Representation decision
+
+Use F3-independent for the first native 3D smoke implementation. On 9 real contact pairs, the ideal, local-missing and combined-perturbation PQ3D scores were 0.9773, 0.9763 and 0.1560. Standard Mutex Watershed scored 1.0000, 0.0138 and 0.0114. On 10 dense ROIs, combined scores were 0.4596 and 0.0420 respectively. The perturbations are representation-specific, so a boundary error and an affinity edge error are not calibrated to equal severity. The low combined score requires a real-prediction check before 8k. A1/A2 remain pending. See the complete per-ROI CSV in archive_v34 and the sampling limitations in V34_STATUS.md.

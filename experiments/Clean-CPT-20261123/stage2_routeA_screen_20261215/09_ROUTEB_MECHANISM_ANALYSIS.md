@@ -1,0 +1,3 @@
+# Frozen linear and relation probes
+
+The matched probe experiment ran on 145 fixed windows from the 12+2 split. Layer 23, native input, two-volume mean same-instance AUROC was 0.8465 / 0.8980 / 0.9137 for P0 / Clean-C0 / Clean-C1. Adjacent-token different-instance AUROC was 0.8323 / 0.6973 / 0.7481. Foreground AUROC was 0.9603 / 0.9843 / 0.9840. Cross-Z evaluation had enough balanced pairs on only one validation source. Do not infer general identity matching ability from that row. The archive contains layer-, scale- and volume-specific AUROC, AP, Precision and Recall. Instance size matching and true interface sampling remain open. The cosine foreground-relation margin is within-minus-fg_bg, distinct from the foreground probe and from within-minus-between.

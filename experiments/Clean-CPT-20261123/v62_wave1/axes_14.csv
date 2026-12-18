@@ -1,0 +1,15 @@
+volume,XY_XZ,XY_YZ,XZ_YZ,points,check
+muller21_high_c3,65,65,65,274625,PASS
+muller21_low_c1,65,65,65,274625,PASS
+muller21_low_c2,65,65,65,274625,PASS
+openorganelle_jrc_jurkat-1_recon-1_test0,65,65,65,274625,PASS
+openorganelle_jrc_macrophage-2_recon-1_test0,65,65,65,274625,PASS
+han24_neg0,65,65,65,274625,PASS
+han24_pos0,65,65,65,274625,PASS
+han24_pos2,65,65,65,274625,PASS
+openorganelle_jrc_mus-kidney_recon-1_test0,65,65,65,274625,PASS
+jiang25_vol1,65,65,65,274625,PASS
+kunduri22_train01,65,65,65,274625,PASS
+kunduri22_train02,65,65,65,274625,PASS
+jiang25_vol2,65,65,65,274625,PASS
+muller21_high_c1,65,65,65,274625,PASS

@@ -1,0 +1,321 @@
+logical,host,index,uuid,device,total_mib,used_mib,free_mib,util,processes,cpu_affinity,load1,available_kib,tmp_free_bytes,read_mib_s_cached_possible,nccl_compiled,topology
+G0,mira-4090-8,0,GPU-034103d3-12db-81f4-99c2-d460723b1ddb,NVIDIA GeForce RTX 4090,24564,1,24216,0,[],112,1.224609375,509398508,95910043648,219.0612047905527,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G1,mira-4090-8,1,GPU-e7aaafa4-9c15-efe1-22da-25ecb7dbaffc,NVIDIA GeForce RTX 4090,24564,1,24216,0,[],112,1.224609375,509398508,95910043648,219.0612047905527,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G2,mira-4090-8,2,GPU-19078a56-be0c-a9a5-d145-8654f72b4fa3,NVIDIA GeForce RTX 4090,24564,1,24216,0,[],112,1.224609375,509398508,95910043648,219.0612047905527,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G3,mira-4090-8,3,GPU-ba122f4c-753f-26cf-cdca-df4009113655,NVIDIA GeForce RTX 4090,24564,1,24216,0,[],112,1.224609375,509398508,95910043648,219.0612047905527,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+busy,mira-4090-7,0,GPU-e7d56fea-8409-6cf0-e2e7-ceda9fd00ec5,NVIDIA GeForce RTX 4090,24564,938,23279,0,"[['642873', '../../../../frontier_baselines_20261202/envs/nnunet/bin/python', '464'], ['822035', 'experiments/Clean-CPT-20261123/stage2_routeA_screen_20261215/v35_warmstart/../../../../frontier_baselines_20261202/envs/nnunet/bin/python', '464']]",112,1.2431640625,516401800,98669481984,219.07350611776042,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G4,mira-4090-7,1,GPU-29591cdf-1498-85e8-bb8c-158082a53728,NVIDIA GeForce RTX 4090,24564,0,24217,0,[],112,1.2431640625,516401800,98669481984,219.07350611776042,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G5,mira-4090-7,2,GPU-794aaaef-6c72-f6ac-b6d0-a07ba3f76364,NVIDIA GeForce RTX 4090,24564,0,24217,0,[],112,1.2431640625,516401800,98669481984,219.07350611776042,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G6,mira-4090-7,3,GPU-5a68cc29-a13a-bf90-858e-079e14de807a,NVIDIA GeForce RTX 4090,24564,0,24217,0,[],112,1.2431640625,516401800,98669481984,219.07350611776042,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G7,mira-4090-5,0,GPU-8dfc2e97-8704-c8fc-37dd-b0a36080cb82,NVIDIA GeForce RTX 4090,24564,2,24210,0,[],112,1.28076171875,514392232,27595243520,206.70085812672954,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G8,mira-4090-5,1,GPU-37da8c7f-db67-2ab3-fbb5-d6e6e8d79eb5,NVIDIA GeForce RTX 4090,24564,2,24210,0,[],112,1.28076171875,514392232,27595243520,206.70085812672954,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G9,mira-4090-5,2,GPU-8b76fe16-ac81-6a39-50fa-aaaa6cbe90a8,NVIDIA GeForce RTX 4090,24564,2,24210,0,[],112,1.28076171875,514392232,27595243520,206.70085812672954,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+G10,mira-4090-5,3,GPU-6f9f8d76-2796-e9bc-24d8-bdc0f5a817fb,NVIDIA GeForce RTX 4090,24564,2,24210,0,[],112,1.28076171875,514392232,27595243520,206.70085812672954,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+busy,mira-4090-4,0,GPU-bf09d6dc-e6e7-d7a9-d832-078992cc5b64,NVIDIA GeForce RTX 4090,24564,1281,22935,0,"[['741829', 'other_project/envs/Connect2/bin/python', '1262']]",112,1.5400390625,497137336,14574546944,227.2935307541423,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+busy,mira-4090-4,1,GPU-f28d7a27-f7ad-08fc-0916-23c6e8387a88,NVIDIA GeForce RTX 4090,24564,555,23661,0,"[['741829', 'other_project/envs/Connect2/bin/python', '536']]",112,1.5400390625,497137336,14574546944,227.2935307541423,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+busy,mira-4090-4,2,GPU-810e46d6-e9f8-7260-2270-5223349a4173,NVIDIA GeForce RTX 4090,24564,555,23661,0,"[['741829', 'other_project/envs/Connect2/bin/python', '536']]",112,1.5400390625,497137336,14574546944,227.2935307541423,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"
+busy,mira-4090-4,3,GPU-71725d2c-ed94-a59f-4c11-10f14e35a169,NVIDIA GeForce RTX 4090,24564,555,23661,0,"[['741829', 'other_project/envs/Connect2/bin/python', '536']]",112,1.5400390625,497137336,14574546944,227.2935307541423,True,"[4mGPU0	GPU1	GPU2	GPU3	NIC0	CPU Affinity	NUMA Affinity	GPU NUMA ID[0m
+GPU0	 X 	PIX	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU1	PIX	 X 	SYS	SYS	SYS	0-27,56-83	0		N/A
+GPU2	SYS	SYS	 X 	PIX	NODE	28-55,84-111	1		N/A
+GPU3	SYS	SYS	PIX	 X 	NODE	28-55,84-111	1		N/A
+NIC0	SYS	SYS	NODE	NODE	 X 				
+
+Legend:
+
+  X    = Self
+  SYS  = Connection traversing PCIe as well as the SMP interconnect between NUMA nodes (e.g., QPI/UPI)
+  NODE = Connection traversing PCIe as well as the interconnect between PCIe Host Bridges within a NUMA node
+  PHB  = Connection traversing PCIe as well as a PCIe Host Bridge (typically the CPU)
+  PXB  = Connection traversing multiple PCIe bridges (without traversing the PCIe Host Bridge)
+  PIX  = Connection traversing at most a single PCIe bridge
+  NV#  = Connection traversing a bonded set of # NVLinks
+
+NIC Legend:
+
+  NIC0: mlx5_0"

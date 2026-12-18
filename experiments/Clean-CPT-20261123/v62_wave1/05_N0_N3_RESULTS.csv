@@ -1,0 +1,8 @@
+arm,status,evidence,Dice3D,PQ3D
+N0,SMOKE_PASSED,200 updates see 15_N0_SMOKE.md,,
+N1,IMPLEMENTING,CPU fusion interface only,,
+N2,IMPLEMENTING,CPU fusion interface only,,
+N3,IMPLEMENTING,CPU fusion interface only,,
+N0-Cap,PLANNED,requires finalized stage dimensions,,
+N-Random,PLANNED,requires verified ViT build,,
+

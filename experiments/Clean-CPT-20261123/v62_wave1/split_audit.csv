@@ -1,0 +1,15 @@
+volume,role,zyx_nm,shape,dtype,label,mask,ssl_same_id
+muller21_high_c3,train,"[16.0, 16.0, 16.0]","(1023, 676, 845)",uint8,uint16,False,True
+muller21_low_c1,train,"[16.0, 16.0, 16.0]","(906, 694, 725)",uint8,uint16,False,True
+muller21_low_c2,train,"[16.0, 16.0, 16.0]","(853, 758, 958)",uint8,uint16,False,False
+openorganelle_jrc_jurkat-1_recon-1_test0,train,"[8.0, 8.0, 8.0]","(256, 1024, 1024)",uint8,uint16,False,True
+openorganelle_jrc_macrophage-2_recon-1_test0,train,"[8.0, 8.0, 8.0]","(256, 1024, 1024)",uint8,uint16,False,True
+han24_neg0,train,"[30, 8, 8]","(265, 1204, 1204)",uint8,uint16,True,True
+han24_pos0,train,"[30, 8, 8]","(362, 1756, 1650)",uint8,uint16,True,True
+han24_pos2,train,"[30, 8, 8]","(281, 1343, 1243)",uint8,uint16,True,False
+openorganelle_jrc_mus-kidney_recon-1_test0,train,"[8.0, 8.0, 8.0]","(256, 1024, 1024)",uint8,uint16,False,False
+jiang25_vol1,train,"[40, 15, 15]","(100, 1000, 1000)",uint8,uint16,False,True
+kunduri22_train01,train,"[16.0, 16.0, 16.0]","(384, 1024, 1024)",uint8,uint16,False,True
+kunduri22_train02,train,"[16.0, 16.0, 16.0]","(128, 1024, 1024)",uint8,uint16,False,False
+jiang25_vol2,val,"[40, 15, 15]","(100, 1000, 1000)",uint8,uint16,False,False
+muller21_high_c1,val,"[16.0, 16.0, 16.0]","(1097, 699, 760)",uint8,uint16,False,False

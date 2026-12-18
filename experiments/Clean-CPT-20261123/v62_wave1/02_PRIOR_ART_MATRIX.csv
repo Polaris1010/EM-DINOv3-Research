@@ -1,0 +1,12 @@
+work,primary,code,scope,overlap,verification_limit
+MuViT CVPR 2026,https://openaccess.thecvf.com/content/CVPR2026/papers/Mantes_MuViT_Multi-Resolution_Vision_Transformers_for_Learning_Across_Scales_in_Microscopy_CVPR_2026_paper.pdf,https://github.com/weigertlab/muvit,显微多分辨率联合输入与轴向RoPE,I01/I08共享物理坐标与尺度,核对正文式1和代码ef182d3的encoders.py 483-496及bblocks.py 38-41；未复现训练
+Metric Positional Encoding,https://www.mdpi.com/2313-433X/12/11/562,待核,UNETR受控间距与两类位置编码,I01真实间距与参考间距,需分开报告绝对性能和对spacing变化的敏感性
+XTRA,https://openreview.net/pdf/9f4261b40cea3e633c55c12f47e0e18e20283e78.pdf,待核,ImageNet因子token及最小体积约束与多阶段聚合,I05显式解耦,依据匿名稿摘要；录用状态未核
+RLCorrector,https://arxiv.org/abs/2106.05487,待核,EM分割后强化学习校正,I04自动纠错,核至摘要；需核对动作空间和3D范围
+Rad-JEPA 3D,https://arxiv.org/abs/2607.26196,https://github.com/huyquoctrinh/radjepa3d,CT遮挡视图预测完整扫描隐特征及H-Mamba,I07跨层隐空间预测,摘要与项目线索；代码未执行
+OmniEM,https://www.biorxiv.org/content/10.1101/2025.04.13.648639v5,https://github.com/pku-maleilab/EM-SSL-project,电镜恢复与2D及3D分割的U形稠密预测,Original多层融合及Pan-EM,预印本与代码线索；监督暴露待逐卷核实
+SpatialDINO,https://www.biorxiv.org/content/10.64898/2025.12.31.697247v2,https://github.com/kirchhausenlab/spatialdino,荧光显微原生三维自监督分割及跟踪,E02与I06利用三维结构,项目README及预印本定位；未运行
+DINO-Med3D,https://arxiv.org/abs/2606.18886,https://github.com/HaoyuHu1/DINO-Med3D,多切片嵌入及代理分割再加入3D适配器,Original与E02维度适配,核至摘要和仓库介绍
+MitoEM 2.0,https://www.nature.com/articles/s41597-026-07731-0,https://github.com/pliu-ai/MitoEM2.0,三维EM实例分割及裁剪重采样元数据,N0与统一基准,发布网格不能替代本地Zarr
+MitoNet,https://www.sciencedirect.com/science/article/pii/S240547122200494X,https://github.com/volume-em/empanada,异质EM训练与实例分割,I06正交推理及Original对照,正交推理不证明跨面蒸馏有效
+μSAM2,https://doi.org/10.64898/2026.11.12.766082,https://github.com/computational-cell-analytics/micro-sam,官方文档区分AIS和APG自动实例模式,Original自动分割对照,官方README取得DOI；原文和训练重叠未完全核实

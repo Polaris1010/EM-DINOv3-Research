@@ -1,7 +1,7 @@
 arm,status,evidence,Dice3D,PQ3D
-N0,MATCHED_RUNNING,Original 200-step smoke passed; see N0_INTERNAL_VOLUME.csv,,
-N1,MATCHED_RUNNING,Three-step fusion passed; see FUSION_SMOKE.csv,,
-N2,MATCHED_RUNNING,Three-step fusion passed; see FUSION_SMOKE.csv,,
-N3,MATCHED_RUNNING,Three-step fusion passed; see FUSION_SMOKE.csv,,
+N0,MATCHED_200_PASS,MATCHED_200.csv; whole-volume checks separate,,
+N1,MATCHED_200_PASS,MATCHED_200.csv; whole-volume checks separate,,
+N2,MATCHED_200_PASS,MATCHED_200.csv; whole-volume checks separate,,
+N3,MATCHED_200_PASS,MATCHED_200.csv; whole-volume checks separate,,
 N0-Cap,PLANNED,requires finalized stage dimensions,,
 N-Random,PLANNED,requires verified ViT build,,

@@ -1,0 +1,25 @@
+{
+  "step": 30000,
+  "model": "C11",
+  "identity": {
+    "manifest_sha256": "f4eeb85ffa4868a58f2688af638433095a0ecf706ca19a0fa5013eee946ddb7f",
+    "config_sha256": "be92a0802d5bfea447d707990caa67ccb20c17edd710468ad2eed86c752a32af",
+    "trainer_sha256": "872d76173f88492723c59275e569e3c817c4bcc86bc7af85a77860fd904def42",
+    "p0_sha256": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035",
+    "schedule": "D2_warm5000_cosine25000",
+    "world_size": 3,
+    "global_batch": 48,
+    "variant": "C11",
+    "aux_weight": 0.1,
+    "leak_weight": 0.01,
+    "dependencies": {
+      "cpt_b.py": "59b30ce275d121ad0b1282d87e9ffcc2bb2d82b03b6d0085e2e76d01680106da",
+      "wave3_grl.py": "08a13b4d176592b4c264442abf1a30d0616b9224b5e7ee40d05ef3d7e8d72f8b",
+      "wave2_det.py": "d19b54f953038e4dbfb821c3a7e577779580b7924e766c21f9ac2b5ccbd22456",
+      "grl.py": "d2cd1cd16f71dec720eed6f08ddfaa0327d2dad42e7dc2f7882fd6ee5bed115d"
+    }
+  },
+  "sample_chain": "273141c32c863e2b622e61b2eabc3d180232600bc727d2a469246dc2f51a8ffe",
+  "teacher_sha256": "10cf90bb7e57d069a176e7522f8c65b27637ad1e6e5fc515a2f84283d9b7097d",
+  "full_sha256": "7915d7db35340d5892c9d16041164d5c55e2dc4a4283a703492f90e56d53611f"
+}

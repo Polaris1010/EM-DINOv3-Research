@@ -1,0 +1,14 @@
+{
+  "arm": "C10-v2",
+  "start": 0,
+  "end": 200,
+  "manifest_sha256": "f4eeb85ffa4868a58f2688af638433095a0ecf706ca19a0fa5013eee946ddb7f",
+  "config_sha256": "be92a0802d5bfea447d707990caa67ccb20c17edd710468ad2eed86c752a32af",
+  "trainer_sha256": "0fcd42bc2d4d3fe9af36c3ecc9f66c6419cbcb76d23302e90b8c73377fb072b1",
+  "p0_sha256": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035",
+  "schedule": "D2_warm5000_cosine25000",
+  "world_size": 3,
+  "global_batch": 48,
+  "variant": "C10-v2",
+  "recipe": "1480e99769514e4edb24ad099553cc95f99cf89ae0e5ab88f187ebd78bedee0e"
+}

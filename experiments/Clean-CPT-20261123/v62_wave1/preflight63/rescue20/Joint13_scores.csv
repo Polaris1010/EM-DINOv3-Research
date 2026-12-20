@@ -1,0 +1,11 @@
+model,scope,threshold,volume,dice
+C00,train,0.55,openorganelle_jrc_mus-kidney_recon-1_test0,0.9468091259798039
+C00,train,0.55,han24_pos2,0.9592290968209491
+C00,lock,0.55,jiang25_vol2,0.8951151135220708
+C00,train,0.55,muller21_high_c1,0.9241593048570773
+C00,train,0.55,kunduri22_train02,0.9677318650259322
+C10,train,0.55,openorganelle_jrc_mus-kidney_recon-1_test0,0.9445891048714345
+C10,train,0.55,han24_pos2,0.9568577543243442
+C10,lock,0.55,jiang25_vol2,0.888686075284449
+C10,train,0.55,muller21_high_c1,0.9226689906331275
+C10,train,0.55,kunduri22_train02,0.9693517770792233

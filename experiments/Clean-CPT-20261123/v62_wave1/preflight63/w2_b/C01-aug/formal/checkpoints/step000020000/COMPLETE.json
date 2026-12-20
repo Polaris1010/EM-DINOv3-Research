@@ -1,0 +1,18 @@
+{
+  "step": 20000,
+  "model": "C01-aug",
+  "identity": {
+    "manifest_sha256": "f4eeb85ffa4868a58f2688af638433095a0ecf706ca19a0fa5013eee946ddb7f",
+    "config_sha256": "be92a0802d5bfea447d707990caa67ccb20c17edd710468ad2eed86c752a32af",
+    "trainer_sha256": "77f303b30aad99c787ff2345b730ac7cc72cddd9455169e6c5139764d8c7176c",
+    "p0_sha256": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035",
+    "schedule": "D2_warm5000_cosine25000",
+    "world_size": 3,
+    "global_batch": 48,
+    "variant": "C01-aug",
+    "recipe": "59b30ce275d121ad0b1282d87e9ffcc2bb2d82b03b6d0085e2e76d01680106da"
+  },
+  "sample_chain": "d6a0880c2a751593eeb756b08fdd3fa63dc8ca68fd639d05be7eff61bacd9e10",
+  "teacher_sha256": "2dcb74457be8cdfbd70234c46e31fcb560d3a030dd2f30b5da1ee0186b7cea01",
+  "full_sha256": "9e12511765c72a827ff681553206403ef1926bafdda78b04068b630cdfd0a330"
+}

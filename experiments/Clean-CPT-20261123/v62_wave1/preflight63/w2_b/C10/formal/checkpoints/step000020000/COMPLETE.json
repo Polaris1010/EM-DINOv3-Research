@@ -1,0 +1,18 @@
+{
+  "step": 20000,
+  "model": "C10",
+  "identity": {
+    "manifest_sha256": "f4eeb85ffa4868a58f2688af638433095a0ecf706ca19a0fa5013eee946ddb7f",
+    "config_sha256": "be92a0802d5bfea447d707990caa67ccb20c17edd710468ad2eed86c752a32af",
+    "trainer_sha256": "d19b54f953038e4dbfb821c3a7e577779580b7924e766c21f9ac2b5ccbd22456",
+    "p0_sha256": "8aa4cbddda325040fc78db2c272754af6ebe8ff2c55f6ec4f1964d8890f66035",
+    "schedule": "D2_warm5000_cosine25000",
+    "world_size": 3,
+    "global_batch": 48,
+    "variant": "C10",
+    "recipe": "59b30ce275d121ad0b1282d87e9ffcc2bb2d82b03b6d0085e2e76d01680106da"
+  },
+  "sample_chain": "d6a0880c2a751593eeb756b08fdd3fa63dc8ca68fd639d05be7eff61bacd9e10",
+  "teacher_sha256": "81ab51c08d5f5343df317138c49a5461ac90171ab313aa6619d19e13eeee90fb",
+  "full_sha256": "31af9b887fc0ef05d35b03589367bfb5b3550c2681df9f506114aa2d1512ebef"
+}

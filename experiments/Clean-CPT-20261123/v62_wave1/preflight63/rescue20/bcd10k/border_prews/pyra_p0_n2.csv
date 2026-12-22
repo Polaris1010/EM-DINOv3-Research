@@ -1,0 +1,3 @@
+dataset,model,volume,original_dice,original_pq,Dice3D,PQ3D,delta_dice,delta_pq,method,zero_count
+me2,N2_FG0_BCD_10k,me2-pyra_test01,0.8753711077273004,0.23431527507778654,0.8753705050296642,0.23431527507778654,-6.026976362427661e-07,0.0,cached native probabilities,804
+me2,P0_FG1_BCD_10k,me2-pyra_test01,0.8986553976816517,0.21586349192847026,0.8986553976816517,0.21586349192847026,0.0,0.0,paired standby,804

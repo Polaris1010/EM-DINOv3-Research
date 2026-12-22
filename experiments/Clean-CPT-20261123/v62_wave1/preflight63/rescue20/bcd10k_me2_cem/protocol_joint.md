@@ -1,0 +1,9 @@
+# U3D-BCD paired joint supervision
+
+Seed 20261015. Three independent 10,000 update runs. Every fourth optimizer update replaces the generated ME2 batch with a pair from the seeded permutation of 20,447 CEM training images. The original ME2 loader still advances on those steps. This retains alignment to the original ME2 stream on non-replaced steps. Each model sees 15,000 ME2 patches and 5,000 distinct CEM image draws. This matches optimizer updates, not 3D voxel supervision.
+
+CEM images use bilinear resize to 160 by 192 and per-image standardization. Integer TIFF IDs use nearest-exact resize. The contour includes both sides of four-neighbor ID changes. Distance uses per-ID padded EDT after resize with contact pixels zeroed before maximum normalization. Contact-only instances have no interior and get zero distance everywhere. All slices replicate the same image, but only the center output plane at each active scale has supervision. Neighboring inputs can still influence center predictions through convolutions. The coarsest scale keeps the zero weight of the original BCD loss.
+
+The training record hashes the full input batch, ordered identifiers and each deep supervision target. The two validation volumes alone determine a single 36-way grid winner shared by all three models. External comparisons retain original preprocessing, with no black-border intervention. Scores are non-blind single-seed evaluations. The two arms have different training mixtures and independently calibrated shared thresholds.
+
+All paths below are relative to the experiment directory. See sanity.log, cem_order.json, verified_200.json, verified_10000.json, each run's trace.jsonl, relay.log and bcd_internal_lock.json. The ALL_DONE flag is written only after all 51 external evaluations and all matching historical rows are present.

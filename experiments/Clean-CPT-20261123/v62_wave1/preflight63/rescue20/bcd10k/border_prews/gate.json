@@ -1,0 +1,6 @@
+{
+  "passed": false,
+  "lock_sha": "653ba59fb4ed3e70be54f784fc0320cebe03e109ca32c9492e652bbaf69fcad6",
+  "normal": "jiang25_vol2",
+  "rule": "per slice 4-connected exact zero, before both masks, no Dice or PQ loss on Jiang25 for any model"
+}

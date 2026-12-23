@@ -1,0 +1,2 @@
+key,shape,spacing,positive_label_count,paths,sha256
+ME2-Pyra,"(500, 4096, 4096)","[30, 8, 8]",37,${PROJECT_ROOT}/clean_cpt_20261123/pyra_full_benchmark_20261130/raw_native_uint8.npy|${PROJECT_ROOT}/clean_cpt_20261123/pyra_full_benchmark_20261130/gt.nii|${PROJECT_ROOT}/clean_cpt_20261123/pyra_full_benchmark_20261130/mask.nii,"['08e8bffd9cf74352ae47aa07aef5e2b84316f5416014ac8b6be0e43f75187303', '725ae4876915851c37d41fe0fb91ea979fcd87e450cc91609f2bd3858f9a4aad', '069e1fbe02d7a5d6886264222ec457083b9c53b939b69107173559eea535f583']"

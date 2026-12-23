@@ -1,0 +1,41 @@
+{
+  "model": "P0_FG1_BCD_10k",
+  "volume": "openorganelle_jrc_macrophage-2_recon-1_test1",
+  "Dice3D": 0.8046940680449226,
+  "PQ3D": 0.42147470268886456,
+  "SQ": 0.8096750867443977,
+  "RQ": 0.5205479452054794,
+  "TP": 114,
+  "FP": 17,
+  "FN": 193,
+  "Merge": 90,
+  "Split": 90,
+  "FP_lt1000": 0,
+  "FP_lt128": 0,
+  "AP50": 0.35185185185185186,
+  "F1_50": 0.5205479452054794,
+  "AP75": 0.2807017543859649,
+  "F1_75": 0.4383561643835616,
+  "IoU3D": 0.6732118084018386,
+  "MAE": 176,
+  "min_voxels": 29297,
+  "steps": 10000,
+  "thresholds": [
+    0.5,
+    0.3,
+    0.25,
+    0.6
+  ],
+  "spacing": [
+    8.0,
+    8.0,
+    8.0
+  ],
+  "method": "recomputed same checkpoint, unchanged inference settings",
+  "zero_count": 52334,
+  "original_dice": 0.8046940680449226,
+  "original_pq": 0.42147470268886456,
+  "delta_dice": 0.0,
+  "delta_pq": 0.0,
+  "wall_s": 122.43872570991516
+}

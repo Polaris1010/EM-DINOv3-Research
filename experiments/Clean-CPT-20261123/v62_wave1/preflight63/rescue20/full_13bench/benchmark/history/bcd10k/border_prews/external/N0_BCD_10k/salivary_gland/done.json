@@ -1,0 +1,41 @@
+{
+  "model": "N0_BCD_10k",
+  "volume": "salivary_gland",
+  "Dice3D": 2.0909943723737824e-06,
+  "PQ3D": 0.0,
+  "SQ": 0.0,
+  "RQ": 0.0,
+  "TP": 0,
+  "FP": 259,
+  "FN": 131,
+  "Merge": 0,
+  "Split": 0,
+  "FP_lt1000": 0,
+  "FP_lt128": 0,
+  "AP50": 0.0,
+  "F1_50": 0.0,
+  "AP75": 0.0,
+  "F1_75": 0.0,
+  "IoU3D": 1.0454982792524003e-06,
+  "MAE": 128,
+  "min_voxels": 4445,
+  "steps": 10000,
+  "thresholds": [
+    0.5,
+    0.3,
+    0.25,
+    0.6
+  ],
+  "spacing": [
+    15,
+    15,
+    15
+  ],
+  "method": "recomputed same checkpoint, unchanged inference settings",
+  "zero_count": 1255663880,
+  "original_dice": 2.0876730309273576e-06,
+  "original_pq": 0.0,
+  "delta_dice": 3.3213414464247443e-09,
+  "delta_pq": 0.0,
+  "wall_s": 935.311274766922
+}

@@ -1,0 +1,11 @@
+key,shape,spacing,positive_label_count,paths,sha256
+muller21_high_c2,"(1043, 606, 870)","[16.0, 16.0, 16.0]",315,${DATA_ROOT}/MitoVerse_data/data/muller21/high_c2.zarr,['9f1ec143b5eee05add49e79985cd7cd3ecb3aba9689263779a9fad348240a6f2']
+muller21_high_c4,"(1022, 545, 1082)","[16.0, 16.0, 16.0]",246,${DATA_ROOT}/MitoVerse_data/data/muller21/high_c4.zarr,['4a733bc01ae5527f3895bddf8f0d2a7f1dc151e338839110820a7140af6885a1']
+muller21_low_c3,"(912, 705, 880)","[16.0, 16.0, 16.0]",308,${DATA_ROOT}/MitoVerse_data/data/muller21/low_c3.zarr,['dcde05e826bd667cef142d09990a211180074e6e6625b1ae329874e3703ae1a8']
+openorganelle_jrc_jurkat-1_recon-1_test1,"(256, 1024, 1024)","[8.0, 8.0, 8.0]",149,${DATA_ROOT}/MitoVerse_data/data/openorganelle/jrc_jurkat-1_recon-1_test1.zarr,['657345aace0070ce06f8cd35e9e09d3f29322e8945426830cb3fd27ac3ee3f2f']
+openorganelle_jrc_macrophage-2_recon-1_test1,"(256, 1024, 1024)","[8.0, 8.0, 8.0]",307,${DATA_ROOT}/MitoVerse_data/data/openorganelle/jrc_macrophage-2_recon-1_test1.zarr,['c3a0fa1b7be36e01fc8a521f34b7b51b5359a2c50ab171179ff22da94f376adb']
+han24_neg1,"(374, 1110, 1056)","[30.0, 8.0, 8.0]",230,${DATA_ROOT}/MitoVerse_data/data/han24/neg1.zarr,['e4a1bb1cc0cb747298754dddaf5fc58922b5b2dbf22a1d2ae5537e4eb5acbb3a']
+han24_pos1,"(371, 1640, 1632)","[30.0, 8.0, 8.0]",271,${DATA_ROOT}/MitoVerse_data/data/han24/pos1.zarr,['ceb8298aeae1a08a24c8eac45eaf5d97a93008d4c85480d21aaa20a96d6fa972']
+openorganelle_jrc_mus-kidney_recon-1_test1,"(256, 1024, 1024)","[8.0, 8.0, 8.0]",480,${DATA_ROOT}/MitoVerse_data/data/openorganelle/jrc_mus-kidney_recon-1_test1.zarr,['e6889497cd2e89d655e1fe2b7bc41eb0e21a3c00eda3d6e9b7533761b86df34b']
+jiang25_vol0,"(100, 1000, 1000)","[40.0, 15.0, 15.0]",610,${DATA_ROOT}/MitoVerse_data/data/jiang25/vol0.zarr,['0e5da5c02c2b050562b1c90914449ee6024541917597eade3a44ca313588658b']
+kunduri22_test01,"(512, 1024, 1024)","[16.0, 16.0, 16.0]",231,${DATA_ROOT}/MitoVerse_data/data/kunduri22/test01.zarr,['73e9a5fd629d044892bc5dffd4bff2b45cc6375dabc7faa149cccbb99ee84b15']

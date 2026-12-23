@@ -1,0 +1,38 @@
+{
+  "model": "P0_FG1_BCD_ME2CEM_10k",
+  "volume": "salivary_gland",
+  "Dice3D": 0.00019155360315223588,
+  "PQ3D": 0.0,
+  "SQ": 0.0,
+  "RQ": 0.0,
+  "TP": 0,
+  "FP": 863,
+  "FN": 131,
+  "Merge": 3,
+  "Split": 5,
+  "FP_lt1000": 0,
+  "FP_lt128": 0,
+  "AP50": 0.0,
+  "F1_50": 0.0,
+  "AP75": 0.0,
+  "F1_75": 0.0,
+  "IoU3D": 9.57859756505016e-05,
+  "MAE": 732,
+  "min_voxels": 4445,
+  "steps": 10000,
+  "thresholds": [
+    0.85,
+    0.3,
+    0.25,
+    0.6
+  ],
+  "spacing": [
+    15,
+    15,
+    15
+  ],
+  "dataset": "mb1",
+  "seconds": 1582.436476945877,
+  "inference_seconds": 1425.2664942741394,
+  "peak_reserved_gib": 4.984375
+}

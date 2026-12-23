@@ -1,0 +1,41 @@
+{
+  "model": "N2_FG0_BCD_10k",
+  "volume": "openorganelle_jrc_jurkat-1_recon-1_test1",
+  "Dice3D": 0.8235284243411033,
+  "PQ3D": 0.5243526758387026,
+  "SQ": 0.7998037650451096,
+  "RQ": 0.6556016597510373,
+  "TP": 79,
+  "FP": 13,
+  "FN": 70,
+  "Merge": 61,
+  "Split": 62,
+  "FP_lt1000": 0,
+  "FP_lt128": 0,
+  "AP50": 0.4876543209876543,
+  "F1_50": 0.6556016597510373,
+  "AP75": 0.37714285714285717,
+  "F1_75": 0.5477178423236515,
+  "IoU3D": 0.6999985731740918,
+  "MAE": 57,
+  "min_voxels": 29297,
+  "steps": 10000,
+  "thresholds": [
+    0.5,
+    0.3,
+    0.25,
+    0.6
+  ],
+  "spacing": [
+    8.0,
+    8.0,
+    8.0
+  ],
+  "method": "recomputed same checkpoint, unchanged inference settings",
+  "zero_count": 27107,
+  "original_dice": 0.8235275303413213,
+  "original_pq": 0.5243489591073454,
+  "delta_dice": 8.939997819812362e-07,
+  "delta_pq": 3.716731357239489e-06,
+  "wall_s": 141.04940247535706
+}

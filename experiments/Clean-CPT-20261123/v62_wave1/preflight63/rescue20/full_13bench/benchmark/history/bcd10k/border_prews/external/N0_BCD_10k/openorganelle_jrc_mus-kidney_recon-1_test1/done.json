@@ -1,0 +1,41 @@
+{
+  "model": "N0_BCD_10k",
+  "volume": "openorganelle_jrc_mus-kidney_recon-1_test1",
+  "Dice3D": 0.9235365984002815,
+  "PQ3D": 0.6858405220882678,
+  "SQ": 0.8808960834161238,
+  "RQ": 0.7785714285714286,
+  "TP": 327,
+  "FP": 33,
+  "FN": 153,
+  "Merge": 310,
+  "Split": 295,
+  "FP_lt1000": 0,
+  "FP_lt128": 0,
+  "AP50": 0.6374269005847953,
+  "F1_50": 0.7785714285714287,
+  "AP75": 0.5879017013232514,
+  "F1_75": 0.7404761904761904,
+  "IoU3D": 0.8579359010513739,
+  "MAE": 120,
+  "min_voxels": 29297,
+  "steps": 10000,
+  "thresholds": [
+    0.5,
+    0.3,
+    0.25,
+    0.6
+  ],
+  "spacing": [
+    8.0,
+    8.0,
+    8.0
+  ],
+  "method": "recomputed same checkpoint, unchanged inference settings",
+  "zero_count": 1619,
+  "original_dice": 0.9235500055423961,
+  "original_pq": 0.6870454654880709,
+  "delta_dice": -1.3407142114618686e-05,
+  "delta_pq": -0.0012049433998030379,
+  "wall_s": 330.0763523578644
+}

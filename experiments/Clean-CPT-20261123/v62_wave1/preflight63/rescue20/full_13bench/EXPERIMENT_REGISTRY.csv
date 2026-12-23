@@ -1,0 +1,56 @@
+run,n,last_loss,peak_GiB,s_step,status
+S7,504,1.88229,13.49,1.13,200 paired PASS
+G3,504,1.85125,14.18,1.134,200 paired PASS
+G5,473,2.4283,9.88,1.257,200 paired PASS
+D1_1_H000_jiang25_vol2,1,,,,complete
+D1_1_H000_muller21_high_c1,1,,,,complete
+D1_1_H001_jiang25_vol2,1,,,,complete
+D1_1_H001_muller21_high_c1,1,,,,complete
+D1_1_H010_jiang25_vol2,1,,,,complete
+D1_1_H010_muller21_high_c1,1,,,,complete
+D1_1_H011_jiang25_vol2,1,,,,complete
+D1_1_H011_muller21_high_c1,1,,,,complete
+D1_1_H100_jiang25_vol2,1,,,,complete
+D1_1_H100_muller21_high_c1,1,,,,complete
+D1_1_H101_jiang25_vol2,1,,,,complete
+D1_1_H110_jiang25_vol2,1,,,,complete
+D1_1_H111_jiang25_vol2,1,,,,complete
+D1_2_H000_jiang25_vol2,1,,,,complete
+D1_2_H000_muller21_high_c1,1,,,,complete
+D1_2_H001_jiang25_vol2,1,,,,complete
+D1_2_H001_muller21_high_c1,1,,,,complete
+D1_2_H010_jiang25_vol2,1,,,,complete
+D1_2_H010_muller21_high_c1,1,,,,complete
+D1_2_H011_jiang25_vol2,1,,,,complete
+D1_2_H011_muller21_high_c1,1,,,,complete
+D1_2_H100_jiang25_vol2,1,,,,complete
+D1_2_H100_muller21_high_c1,1,,,,complete
+D1_2_H101_jiang25_vol2,1,,,,complete
+D1_2_H110_jiang25_vol2,1,,,,complete
+D1_2_H111_jiang25_vol2,1,,,,complete
+D1_3_H000_jiang25_vol2,1,,,,complete
+D1_3_H000_muller21_high_c1,1,,,,complete
+D1_3_H001_jiang25_vol2,1,,,,complete
+D1_3_H001_muller21_high_c1,1,,,,complete
+D1_3_H010_jiang25_vol2,1,,,,complete
+D1_3_H010_muller21_high_c1,1,,,,complete
+D1_3_H011_jiang25_vol2,1,,,,complete
+D1_3_H011_muller21_high_c1,1,,,,complete
+D1_3_H100_jiang25_vol2,1,,,,complete
+D1_3_H100_muller21_high_c1,1,,,,complete
+D1_3_H101_jiang25_vol2,1,,,,complete
+D1_3_H110_jiang25_vol2,1,,,,complete
+D1_3_H111_jiang25_vol2,1,,,,complete
+v76_D0,8,,,,internal border paired
+v76_B,2,,,,enriched windows
+v76_A,1260,,,,"offline incomplete OOF, no validation claim"
+v76_center2000,0,,,,started
+v76_center6000,0,,,,started
+v76_center10000,0,,,,started
+S7_FG1_10k,7992,0.5986692905426025,,1.0905680129895579,snapshot
+G3_FG1_10k,7860,0.6462265849113464,,1.1089678693667016,snapshot
+G5_FG1_10k,6858,0.8764646053314209,,1.2710906396492052,snapshot
+v76_O,38,,,,partial paired internal evaluation
+v76_S,0,,,,partial paired internal evaluation
+v76_H,2,,,,partial paired internal evaluation
+v76_K,0,,,,partial paired internal evaluation

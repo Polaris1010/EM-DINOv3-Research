@@ -235,3 +235,19 @@ ccf-experiment-designer. Native-grid labels.build reproduces training label sema
 
 ccf-integrity-auditor. Hidden intervention pilot 247 rows, 217 truncated, 30 intact including 12 nonzero (9 positive and 3 negative) at six region keys. Two of twelve signs differ from pixel and two from local PQ. Repeated steps are clustered. Center pilot failed import resolution for decode, then isolated module path in center_ok.py and reused the cached first cases. Old GPU snapshots are historical. Kappa pilot uses a bounded 15x33x33 box, 26 connectivity and pre-filter endpoint connection, not final watershed correctness. Repeated pairs share PQ and must not inflate sample counts. ccf-idea-optimizer keeps both sparse utility and continuous bottleneck as candidates only. M2 held. Benchmarks isolated from research decisions.
 
+
+### v7.6 evidence snapshot 04 2026-12-23T04:13:37.103768+00:00
+
+Paired training traces confirmed equal input and supervision hashes for first 7087 updates. G3 8103, S7 8248, G5 7087 at capture. Snapshot grad is projection gradient, not global. Existing relay_v2 runs 10k then 2k on the same internal pair only. No promotion or selection.
+
+Müller O000→O001 PQ by model (GT distance changes marker and terrain together). N0 .7171→.8276, P0 .6210→.8411, FG0 .6398→.8468, FG1 .5825→.8493. FG1 contact FN 142→2 of 242. At support-clipped marker stage, 177/242 FG1 contact GT share at least one marker with another GT vs 115 for N0. No FG1 contact GT has zero markers. Shared overlap is not sufficient evidence of a final merge. In Jiang25 O111 .7475 for all models shows even perfect channels retain decoder limitations. GT interventions cannot rank models.
+
+M1-B uses stride-16 tokens interpolated to 4-pixel samples, up to 16 grid samples per token area. Query count is not independent sample count. Median nominal search candidates at 256 square are 13 and 5. Original negative margin AUROC .4095/.5131 vs reverse .5905/.4869, no consistent gain. Displacement is prediction displacement conditional on match, not GT velocity. Texture matching remains unresolved. Kappa bounded pilot lacks intact different-ID pairs, so no bridge or training claim. Prioritize complete neighborhoods.
+
+- jiang25_vol2 H 16
+- jiang25_vol2 K 1
+- jiang25_vol2 O 32
+- jiang25_vol2 S 12
+- muller21_high_c1 H 11
+- muller21_high_c1 O 26
+- muller21_high_c1 S 4

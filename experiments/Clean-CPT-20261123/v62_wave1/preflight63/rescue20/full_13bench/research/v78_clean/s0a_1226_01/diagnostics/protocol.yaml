@@ -1,0 +1,19 @@
+version: v24576012/official_retry1
+weight: iteration_10000.pth strict
+subset: manifest val only, 11 cases
+input: nnUNet prepared, no TTA, no deep supervision, BF16 CUDA, paired windows stride 50%, FP32 Gaussian logits sigma n/8, linear centre resample then single sigmoid, native B zero on mask2
+BCD: B>0.85 C<0.5 D>0.25, mask B>0.5, seeds 26 min20, native bounded_bcd terrain -D, split6 before size deletion
+P0-EDT: seed B>0.85, support B>0.5, terrain negative physical EDT in nm
+P1-EDT: P0-EDT plus C<0.5
+T00: BCD
+T10: D gate replaced by physical EDT normalized by maximum within each 6-connected support component, >0.25, original terrain
+T01: BCD seeds with physical EDT terrain
+T11: T10 with physical EDT terrain
+extra: Stem/Beta T10 T01 T11, BCD D threshold 0.10 0.15 0.20 0.30 or bypass, no optimization
+V15: original grid ceil 15000000 / prod(spacing_nm), executed before scoring ROI per locked implementation
+V0: skip final drop only
+score: valid only, no GT filter, retain IDs across ignore, VolumeScore PQ, SA at inclusive IoU 50 to 95 by 5 maximum cardinality, SQ NA without TP, missing NA, VI joint including background
+contact: six-neighbour distinct positive valid IDs
+D_reference: per-ID native inner EDT minus one normalized, center >=0.9, descriptive voxel AP only
+decision: single seed development evidence only, no selection on external cases
+

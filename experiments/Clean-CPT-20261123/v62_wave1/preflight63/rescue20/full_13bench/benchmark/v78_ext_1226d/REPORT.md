@@ -28,3 +28,5 @@ V0 retains all final predictions. V15 deletes predicted IDs smaller than 15 mill
 | APG | MB1-6 | V15 | 0.4243 | 0.2866 | 0.6268 | 0.8437 | 0.4857 | 234 | 374 | 434 |
 | APG | ME2-10 | V0 | 0.3781 | 0.1968 | 0.8569 | 0.7841 | 0.4770 | 2270 | 4249 | 1246 |
 | APG | ME2-10 | V15 | 0.4123 | 0.2214 | 0.8383 | 0.7890 | 0.5169 | 1907 | 2416 | 1609 |
+
+Update on 27 December. N0 Pyra and N0 ME2-11 are now included in the CSVs. See [paired ME2-10 diagnostics](diag27/REPORT.md).

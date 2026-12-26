@@ -1,0 +1,11 @@
+case,total,lost,gain,net,both,neither
+me2-beta_test01,320,87,5,82,120,108
+me2-beta_test02,247,74,4,70,124,45
+me2-beta_test03,307,86,3,83,175,43
+me2-jurkat_test01,150,16,2,14,103,29
+me2-macro_test01,274,36,2,34,132,104
+me2-mossy_test01,230,56,1,55,56,117
+me2-mossy_test02,271,47,1,46,62,161
+me2-podo_test01,480,13,6,7,420,41
+me2-sperm_test01,231,34,11,23,95,91
+me2-stem_test01,1006,98,27,71,309,572

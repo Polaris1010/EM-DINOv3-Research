@@ -1,0 +1,562 @@
+[
+  {
+    "case": "c_elegans",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "AutomaticPromptGenerator",
+    "tile": [
+      null,
+      null,
+      false
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 253.73760619503446,
+      "inference": 232.89896577200852,
+      "peak_gpu": 7.70703125,
+      "rss": 3.8686485290527344
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "fly_brain",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "AutomaticPromptGenerator",
+    "tile": [
+      null,
+      null,
+      false
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 201.45578052685596,
+      "inference": 197.3981047961861,
+      "peak_gpu": 7.70703125,
+      "rss": 4.078643798828125
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "glycolytic_muscle",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "AutomaticPromptGenerator",
+    "tile": [
+      null,
+      null,
+      false
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 149.97575018089265,
+      "inference": 147.85208364995196,
+      "peak_gpu": 7.845703125,
+      "rss": 6.239067077636719
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "hela_cell",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "AutomaticPromptGenerator",
+    "tile": [
+      null,
+      null,
+      false
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 299.49619666300714,
+      "inference": 297.2327500609681,
+      "peak_gpu": 7.70703125,
+      "rss": 4.114173889160156
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "lucchi_pp",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 719.0914590409957,
+      "inference": 716.8553949599154,
+      "peak_gpu": 6.5625,
+      "rss": 12.207138061523438
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "salivary_gland",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 8012.43513643695,
+      "inference": 8009.5245068729855,
+      "peak_gpu": 6.212890625,
+      "rss": 146.7640609741211
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-beta_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 4030.689931800007,
+      "inference": 4008.765121158969,
+      "peak_gpu": 6.18359375,
+      "rss": 50.64080047607422
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-beta_test02",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 4725.371592196985,
+      "inference": 4703.465903549979,
+      "peak_gpu": 6.154296875,
+      "rss": 64.08883666992188
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-beta_test03",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 5364.44258905109,
+      "inference": 5359.653532634955,
+      "peak_gpu": 5.958984375,
+      "rss": 50.94302749633789
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-jurkat_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 2451.296124299057,
+      "inference": 2446.507283653831,
+      "peak_gpu": 5.9375,
+      "rss": 19.67232894897461
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-macro_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 1055.6907048610155,
+      "inference": 1043.8345688089612,
+      "peak_gpu": 5.9375,
+      "rss": 19.83226776123047
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-mossy_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 4102.681035664049,
+      "inference": 4100.923025703989,
+      "peak_gpu": 6.189453125,
+      "rss": 43.91086959838867
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-mossy_test02",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 7464.023482396966,
+      "inference": 7462.309292040009,
+      "peak_gpu": 6.166015625,
+      "rss": 83.30386734008789
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-podo_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 2126.9223260469735,
+      "inference": 2124.572385121137,
+      "peak_gpu": 6.533203125,
+      "rss": 19.73952865600586
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-sperm_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 3158.650022102054,
+      "inference": 3156.342970017111,
+      "peak_gpu": 5.9375,
+      "rss": 37.208553314208984
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  },
+  {
+    "case": "me2-stem_test01",
+    "weight": "hvit_s_em_mito",
+    "version": "1.7.5",
+    "sha256": {
+      "hvit_s_em_mito": "5a9d6099720d52b49b15827afcb21e8ceba1d52c80263e775c0896e7688553f7",
+      "hvit_s_em_mito_decoder": "6e609167db0899d036384cb111d52aa555aa51093a7d0a5bb6123e7abb41c9df"
+    },
+    "opts": {
+      "model_type": "hvit_s_em_mito",
+      "device": "cuda",
+      "ndim": 3
+    },
+    "mode": "apg",
+    "class_name": "TiledAutomaticPromptGenerator",
+    "tile": [
+      [
+        4,
+        512,
+        512
+      ],
+      [
+        2,
+        128,
+        128
+      ],
+      true
+    ],
+    "overrides": {},
+    "cost": {
+      "seconds": 739.0159418850671,
+      "inference": 736.5290790840518,
+      "peak_gpu": 5.951171875,
+      "rss": 8.949775695800781
+    },
+    "exposure": "No task fine-tuning; ME2 ID; Lucchi image overlap possible; not strict OOD."
+  }
+]

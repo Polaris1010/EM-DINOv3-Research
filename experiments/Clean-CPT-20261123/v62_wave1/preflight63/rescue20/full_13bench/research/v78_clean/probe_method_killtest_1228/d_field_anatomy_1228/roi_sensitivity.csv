@@ -1,0 +1,7 @@
+case,mode,view,same_marker,PQ,shared,bgFP,merge,split,TP,FP,FN
+me2-mossy_val01,T10_all,V0,False,-0.008357797092324537,0.0,0.0,0.0,1.0,0.0,4.0,0.0
+me2-mossy_val01,T10_all,V15,False,-1.909386099641086e-05,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+me2-mossy_val01,T01_all,V0,True,-0.0017994998628780845,0.0,0.0,0.0,0.0,0.0,1.0,0.0
+me2-mossy_val01,T01_all,V15,True,1.6322504337029642e-06,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+me2-pyra_val01,T01_all,V0,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+me2-pyra_val01,T01_all,V15,True,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0

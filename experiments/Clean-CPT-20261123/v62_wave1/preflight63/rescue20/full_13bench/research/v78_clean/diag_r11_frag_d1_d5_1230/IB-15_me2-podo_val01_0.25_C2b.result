@@ -1,0 +1,1 @@
+{"model": "IB-15", "case": "me2-podo_val01", "view": "C2b", "t": 0.25, "GT": 452, "smallN": 35, "smallTP": 21, "PQ": 0.8214232393785649, "mSA": 0.6745998706786109, "TP": 431, "FP": 60, "FN": 21, "bgFP": 38, "shared": 0.004424778761061947, "multi": 14, "merged": 0, "affected": 0}

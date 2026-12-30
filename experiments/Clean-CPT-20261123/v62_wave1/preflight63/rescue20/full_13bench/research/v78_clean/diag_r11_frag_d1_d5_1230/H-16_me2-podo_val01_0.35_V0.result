@@ -1,0 +1,1 @@
+{"model": "H-16", "case": "me2-podo_val01", "view": "V0", "t": 0.35, "GT": 452, "smallN": 35, "smallTP": 17, "PQ": 0.7401786625075008, "mSA": 0.5639398754785161, "TP": 427, "FP": 156, "FN": 25, "bgFP": 63, "shared": 0.01327433628318584, "multi": 35, "merged": 0, "affected": 0}

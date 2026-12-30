@@ -1,0 +1,1 @@
+{"model": "H-17", "case": "me2-stem_val01", "view": "V0", "t": 0.325, "GT": 1220, "smallN": 678, "smallTP": 508, "PQ": 0.5344633319743253, "mSA": 0.2772675098339695, "TP": 910, "FP": 420, "FN": 310, "bgFP": 76, "shared": 0.16229508196721312, "multi": 162, "merged": 0, "affected": 0}

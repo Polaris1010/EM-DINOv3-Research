@@ -1,0 +1,1 @@
+{"model": "IB-15", "case": "me2-stem_val01", "view": "V0", "t": 0.35, "GT": 1220, "smallN": 678, "smallTP": 490, "PQ": 0.48776279117476645, "mSA": 0.23750702702898252, "TP": 905, "FP": 621, "FN": 315, "bgFP": 21, "shared": 0.021311475409836064, "multi": 276, "merged": 0, "affected": 0}

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/opt/data/3_117/tanghr/codex/experiments/Clean-CPT-20261123/v62_wave1/preflight63/rescue20/full_13bench/research/v78_clean/diag_r11_frag_d1_d5_1230/validate_all.py", line 35, in <module>
+    for c in pairs:assert abs(b[c].mean()-w[c])<1e-10
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

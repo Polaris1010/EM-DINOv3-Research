@@ -1,0 +1,20 @@
+        rule probe         model source   n    AUC     AP  drop_min  drop_max
+         all   D5a            P0  macro 526 0.5718 0.6752    0.5212    0.6671
+         all   D5a Clean-C0_100k  macro 526 0.6685 0.6991    0.6338    0.6965
+         all   D5a           BCD  macro 526 0.7658 0.7826    0.7267    0.8029
+         all   D5b            P0  macro 526 0.5201 0.6119    0.4674    0.6068
+         all   D5b Clean-C0_100k  macro 526 0.4447 0.5356    0.4221    0.5188
+         all   D5b           BCD  macro 526 0.5525 0.6038    0.5253    0.5670
+within_25pct   D5a            P0  macro 158 0.7034 0.7484    0.6293    0.7846
+within_25pct   D5a Clean-C0_100k  macro 158 0.6716 0.7277    0.5895    0.7284
+within_25pct   D5a           BCD  macro 158 0.7859 0.8067    0.7324    0.8460
+within_25pct   D5b            P0  macro 158 0.5575 0.6507    0.4469    0.6691
+within_25pct   D5b Clean-C0_100k  macro 158 0.4891 0.6090    0.3613    0.6113
+within_25pct   D5b           BCD  macro 158 0.6270 0.6903    0.5337    0.7073
+        N  lost  gained
+view                   
+C2b   498   146      60
+V0    504   149      62
+V15   164    54      20
+dmulti -0.008217778833617155 0.8125
+dbulk 0.03537962090024607 0.015625

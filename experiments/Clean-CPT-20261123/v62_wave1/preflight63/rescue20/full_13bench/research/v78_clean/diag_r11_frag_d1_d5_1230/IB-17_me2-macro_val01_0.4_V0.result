@@ -1,0 +1,1 @@
+{"model": "IB-17", "case": "me2-macro_val01", "view": "V0", "t": 0.4, "GT": 39, "smallN": 2, "smallTP": 1, "PQ": 0.39775968154300806, "mSA": 0.20392643908286562, "TP": 31, "FP": 54, "FN": 8, "bgFP": 12, "shared": 0.0, "multi": 17, "merged": 0, "affected": 0}

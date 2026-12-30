@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "/opt/data/3_117/tanghr/codex/experiments/Clean-CPT-20261123/v62_wave1/preflight63/rescue20/full_13bench/research/v78_clean/diag_r11_frag_d1_d5_1230/finish.py", line 11, in <module>
+    call('validate_all','validation.log')
+  File "/opt/data/3_117/tanghr/codex/experiments/Clean-CPT-20261123/v62_wave1/preflight63/rescue20/full_13bench/research/v78_clean/diag_r11_frag_d1_d5_1230/finish.py", line 8, in call
+    with open(log,'w') as g:subprocess.run([sys.executable,name+'.py'],stdout=g,stderr=subprocess.STDOUT,check=True)
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/data/3_117/tanghr/envs/meddinov3/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/data/3_117/tanghr/envs/meddinov3/bin/python', 'validate_all.py']' returned non-zero exit status 1.

@@ -1,0 +1,1 @@
+The server SHA256SUMS covers the original run. This Git archive contains the result tables, per-case receipts, queries, logs and scripts. The 33 intermediate feature and patch arrays (.npy) are retained only on the server. Earlier split diagnostics are in the sibling diag_r11_internal_split_1230 directory.

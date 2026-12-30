@@ -1,0 +1,1 @@
+{"model": "IB-15", "case": "me2-sperm_val01", "view": "V0", "t": 0.325, "GT": 178, "smallN": 4, "smallTP": 1, "PQ": 0.37085840892264277, "mSA": 0.2119042817669025, "TP": 156, "FP": 413, "FN": 22, "bgFP": 117, "shared": 0.06741573033707865, "multi": 37, "merged": 0, "affected": 0}

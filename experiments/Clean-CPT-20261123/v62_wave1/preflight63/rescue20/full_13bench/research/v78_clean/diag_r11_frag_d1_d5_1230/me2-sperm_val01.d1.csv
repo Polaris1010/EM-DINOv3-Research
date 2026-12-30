@@ -1,0 +1,2 @@
+case,seed,gt,n,tp,nmarker,reason,join_gt26,join_B,join_BC,join_D,join_BCD,cover1,cover2,GT,GT20,B,B20,BC,BC20,BCD,BCD20,filtered,filtered20,D,D20,first,path
+me2-sperm_val01,17,56,26474,1,3,D_islands,1,1,1,0,0,0.6558887965551107,0.22746845962075998,1,1,1,1,1,1,9,3,3,3,9,3,BCD,BCD

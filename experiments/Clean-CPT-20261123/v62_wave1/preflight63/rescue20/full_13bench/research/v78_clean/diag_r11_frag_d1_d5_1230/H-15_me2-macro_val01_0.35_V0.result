@@ -1,0 +1,1 @@
+{"model": "H-15", "case": "me2-macro_val01", "view": "V0", "t": 0.35, "GT": 39, "smallN": 2, "smallTP": 2, "PQ": 0.46906280128507677, "mSA": 0.2566479469716161, "TP": 32, "FP": 40, "FN": 7, "bgFP": 28, "shared": 0.20512820512820512, "multi": 5, "merged": 0, "affected": 0}

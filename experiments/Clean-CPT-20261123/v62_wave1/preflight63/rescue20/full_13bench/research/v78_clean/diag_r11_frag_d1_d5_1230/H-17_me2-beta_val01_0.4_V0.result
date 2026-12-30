@@ -1,0 +1,1 @@
+{"model": "H-17", "case": "me2-beta_val01", "view": "V0", "t": 0.4, "GT": 359, "smallN": 0, "smallTP": 0, "PQ": 0.5664432946360693, "mSA": 0.3554216256528237, "TP": 309, "FP": 250, "FN": 50, "bgFP": 123, "shared": 0.1532033426183844, "multi": 71, "merged": 0, "affected": 0}

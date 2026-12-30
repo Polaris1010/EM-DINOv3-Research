@@ -1,0 +1,1 @@
+{"model": "IB-17", "case": "me2-pyra_val02", "view": "V0", "t": "oracle", "GT": 187, "smallN": 45, "smallTP": 34, "PQ": 0.7011686517198051, "mSA": 0.4942147461393159, "TP": 175, "FP": 59, "FN": 12, "bgFP": 44, "shared": 0.0106951871657754, "multi": 11, "merged": 12, "affected": 10}

@@ -1,0 +1,1 @@
+{"model": "IB-15", "case": "me2-mossy_val01", "view": "V0", "t": 0.325, "GT": 167, "smallN": 8, "smallTP": 4, "PQ": 0.5700369625517264, "mSA": 0.3599536288343972, "TP": 141, "FP": 118, "FN": 26, "bgFP": 2, "shared": 0.0, "multi": 41, "merged": 0, "affected": 0}

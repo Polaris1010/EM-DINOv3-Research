@@ -1,0 +1,1 @@
+{"model": "H-17", "case": "me2-jurkat_val01", "view": "V0", "t": 0.4, "GT": 155, "smallN": 0, "smallTP": 0, "PQ": 0.642128120188447, "mSA": 0.45683110223079276, "TP": 153, "FP": 122, "FN": 2, "bgFP": 99, "shared": 0.14838709677419354, "multi": 26, "merged": 0, "affected": 0}

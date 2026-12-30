@@ -1,0 +1,1 @@
+{"model": "IB-17", "case": "me2-podo_val01", "view": "C2b", "t": "oracle", "GT": 452, "smallN": 35, "smallTP": 27, "PQ": 0.8507684398222793, "mSA": 0.7180611775782022, "TP": 438, "FP": 34, "FN": 14, "bgFP": 26, "shared": 0.004424778761061947, "multi": 13, "merged": 12, "affected": 12}

@@ -1,0 +1,1 @@
+{"model": "H-17", "case": "me2-pyra_val04", "view": "V0", "t": 0.3, "GT": 192, "smallN": 45, "smallTP": 35, "PQ": 0.6931759546864679, "mSA": 0.485396851470674, "TP": 180, "FP": 66, "FN": 12, "bgFP": 54, "shared": 0.020833333333333332, "multi": 9, "merged": 0, "affected": 0}

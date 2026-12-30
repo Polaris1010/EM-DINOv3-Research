@@ -1,0 +1,18 @@
+name: R10 CPU ME2 candidate replay
+version: 2026-12-29
+whitelist: [Beta, Jurkat, Macro, Mossy, Podo, Sperm, Stem, Pyra-val01, Pyra-val02, Pyra-val03, Pyra-val04]
+data: v24576012
+arms: [H, HM, IB, PIB, ZIB]
+seeds: [20261015, 20261016]
+input: "internal native ZYX float32 sigmoid B/C/D with cached black border suppression of B; no rescaling"
+official_commit: 75975e889b69a058b66c4fedd33e38c42d9d0b5d
+M64: "B>.60; B>.95 & C<.50; -B. Official process_folder parameters with B,C mapped to interior,boundary"
+D64: "B>.50; B>.85 & C<.50 & D>.25; -D"
+initial: "26-CC markers >=20, 6-WS, keep IDs >=64, multilabel 6-CC. Full mask before valid ROI scoring."
+F500: "per-ID 6-CC >=500. For already connected M64/D64 use exact monotone retained ID mapping."
+R: "force all cases, arm-specific original support. Keep coarse IDs >=50. grey_dilation ball1, minus voxel EDT, watershed 6. Keep IDs >=500 then F500. Conflict counts consider distinct positive IDs before masking."
+implementation: "int32/uint32. Exact SciPy tiled EDT including adaptive halo; stop if maximum distance <= excluded site lower bound. No physical sampling. No GT in decoding."
+metric: "PREV exact R10; IoU>=0.50; mSA 0.50..0.95; SQ null if TP=0. GT IDs preserved across ignore. Merge and split as raw graph degrees >1."
+primary: "macro8 separately per seed then average, Pyra 4->1. Small GT valid volume <15M nm3. Counts summed then averaged over seeds."
+anchors: [V0,V15,B0,B1,B2,B3,C2b]
+sealed: "read-only, no reselection or C rules stacked"

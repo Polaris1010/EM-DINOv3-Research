@@ -1,0 +1,16 @@
+{
+  "status": "ALL_DONE",
+  "git_archive": "3525ae41f06efc388dcab84456ee8e51212846f1",
+  "external_pushed": false,
+  "models": 12,
+  "volumes": 16,
+  "model_volumes": 192,
+  "R0": 192,
+  "R7": 192,
+  "views": 576,
+  "summary": 24,
+  "native": 64,
+  "review": "pending manual review",
+  "sha256": "d6eff2cb8d9a93e9573c1f6b322c8a593c2c8eb32bca0832506a67b851695a0d",
+  "files": 421
+}

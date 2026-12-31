@@ -1,0 +1,7 @@
+test,status
+"widest vs exhaustive thresholds, tie and coordinates",PASS
+19/20 + corner,PASS
+Q/L + same IDs across batches + bypass weak + ignore + cropped + true multi + shell,PASS
+"shared marker and different markers, third ID, bypass and anchor protection",PASS
+"empty, IB base and disabled gradient",PASS
+proxy positive identity,PASS

@@ -1,0 +1,5 @@
+segment,same,hash
+params=[,True,992a80a873b3a9b5f56aa254da70642b71fa65300e239b9f95f578dc5e507115
+  path=folder,True,a910fa03c4bd165516005be831b618716a3e1964fb1337293757dd42704d0bd8
+  full=ok.all(),True,f8b54201f478d5ccedfc0df5014885d700daf9e6622ef7c6dc87472650fdcdef
+   t0=time.perf_counter();bt,True,6832dd065c436e7f9eb1dec242ab2e2ea2ceedba4626d4230c6e1428ac689e72

@@ -1,0 +1,115 @@
+{
+  "jobs": [
+    "B-15",
+    "B-16",
+    "B-17",
+    "PB-17",
+    "A-15",
+    "A-16",
+    "Bpos-17",
+    "Shell-17"
+  ],
+  "device": {
+    "B-15": [
+      99,
+      0
+    ],
+    "B-16": [
+      99,
+      1
+    ],
+    "B-17": [
+      99,
+      2
+    ],
+    "PB-17": [
+      99,
+      3
+    ],
+    "A-15": [
+      97,
+      0
+    ],
+    "A-16": [
+      97,
+      1
+    ],
+    "Bpos-17": [
+      97,
+      2
+    ],
+    "Shell-17": [
+      97,
+      3
+    ]
+  },
+  "seed": "20261000+suffix",
+  "steps": 10000,
+  "baseline": "IB/PIB",
+  "fusion": [
+    0.5,
+    1
+  ],
+  "loss": "IB after deep aggregation + ME2 only",
+  "weights": [
+    1,
+    1,
+    1
+  ],
+  "margin": 0.02,
+  "top": 4,
+  "pairlimits": [
+    4,
+    4
+  ],
+  "schedule": [
+    2000,
+    2500
+  ],
+  "Q": [
+    0.85,
+    0.5,
+    0.25
+  ],
+  "L": [
+    0.9,
+    0.2,
+    0.2
+  ],
+  "seed_filter": [
+    26,
+    20
+  ],
+  "support": 0.5,
+  "final_cc": 6,
+  "views": [
+    "V0",
+    "C2b"
+  ],
+  "C2b": [
+    64,
+    15000000,
+    0.8
+  ],
+  "gates": [
+    0.649,
+    0.6643,
+    0.055,
+    0.1285,
+    0.7844
+  ],
+  "dev": "8 sources, Pyra/4, R7 exploratory reuse; B primary",
+  "reference": "76892586ead1af06c9eb9656b4b0ba8bde164489",
+  "ccfa": {
+    "path": "E:/mira_website_demo/tmp/ccfa_read_1215",
+    "version": "0.13.0",
+    "sha": {
+      "common": "6F64B45B827BC7CA556C34DCFEEF0E236A088062EBBBFDF7AF19A71A2FBCA2D5",
+      "idea-reviewer": "ED33F548DC16C3B455D66559751E56263285ADE7902C30E9D02D8838DF759FF8",
+      "idea-optimizer": "80172521B8BFAC53B3A83BB81B860A06BA3507E6F162CE955BE31D8B74AC2C84",
+      "experiment-designer": "7A5CD8512984024697F53681A432973E96A7607569A6F805042C3CFB33D8F476",
+      "literature-searcher": "32ED42606C06CBCB6712A38834277BD26CF2E42BDB3D28853DF7C7616B6E056F",
+      "integrity-auditor": "3C335B5C1A677387C643AB6B710A5E6651822948D4C80438E1C0561250D0B478"
+    }
+  }
+}

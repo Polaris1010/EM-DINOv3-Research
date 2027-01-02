@@ -1,0 +1,5 @@
+case,gt,reason,xyz,crop,spacing,size,median,candidate_count,sha,seed,scale_nm
+glycolytic_muscle,46,recover,"[391, 109, 136]",140,"[18, 18, 18]",47558,47558,3,308d1ef2812ed01c82a4147911805a9bc7e6112331aa61c44c8b5e960423535d,20261016,100
+c_elegans,,no eligible complete recovery,,,,,,,,,
+me2-pyra_test01,3,"complete reference, target unavailable","[2449, 2406, 259]",140,"[30.0, 8.0, 8.0]",14216,20454.0,2,1c3a6227efe3929acd05f7617bffdc0db10800b70523b17bf5a3dc7c340e09eb,20261016,100
+me2-beta_test01,264,lost-merge,"[610, 338, 725]",140,"[16.0, 16.0, 16.0]",44744,43569.0,20,c6528a1a1d2a44bb105d3a1c08e0134ac43791327e1a948d1fa7981aa163d315,20261016,100

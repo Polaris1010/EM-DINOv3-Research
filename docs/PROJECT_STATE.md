@@ -1,3 +1,5 @@
+> [2027-01-02 · R15–R15.2 results and MB-1 comparison](work_logs/20270102_01_r15_mb1_comparison.md)
+
 > 2026-12-03 的 Wave B、Batch × Steps、Context/3D 后处理、Wave 2 与 Frontier 归档见 [Clean-CPT 本轮状态与交接](work_logs/20261203_01_clean_cpt_results_archive.md)。
 
 > 2026-10-22 完整收尾：最后8个Wei全部完成，新增距离评分304/304；三decoder-seed合计12个run、456开发区域及31,140条MB1逐图指标。完整报告docs/D12_three_seed_report.md，独立CPU重算通过；本轮服务inactive/MainPID0/退出0，无残留作业。代码、指标、报告及工作记录进入draft PR12。本轮停止；独立已授权Coverage-NR沿既有任务继续。此终态覆盖下方历史pending通知。

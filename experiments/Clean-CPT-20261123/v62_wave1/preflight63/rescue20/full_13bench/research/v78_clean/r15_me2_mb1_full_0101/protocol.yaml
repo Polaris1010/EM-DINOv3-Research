@@ -1,0 +1,18 @@
+run: r15_me2_mb1_full_0101
+freeze: fixed exposed reevaluation
+primary: IB R7-V0
+other: [H,PIB,ZIB]
+seeds: [20261015,20261016,20261017]
+native: [MitoNet-ZS,MitoNet-FT,uSAM2-AIS,uSAM2-APG]
+checkpoint: audit/weights.json
+training: forbidden
+views: [R0-V0,R7-V0,R7-V15]
+data: [v24576012-test11,MB1-3D6,EMPIAR-10982-TEM100]
+strong: B>.85 & C<.50 & D>.25, 26-connectivity >=20
+weak: B>.90 & C<.20 & D>.20, 26-connectivity union ID only
+watershed: B>.50 on -D, R14, 6-connected per ID
+V15: delete predicted volume strictly below 15000000 nm^3
+forward: R11 frozen eval, stage2 half, stage3 unchanged, BF16 patch 80x160x192 stride overlap .5 batch 2, Gaussian blend logits FP32, native trilinear before sigmoid, mask2 on B
+score: R14 whole volume, 10 SA from 0.50 to 0.95, locked predictions first
+paper: seed16 fixed, median volume complete GT among split recovered matches for glycolytic_muscle and c_elegans, Pyra same or median complete GT, first ME2-10 lexicographic with lost merged match, tie ID, show absence of event
+archive: local only

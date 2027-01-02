@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Ten volumes and the held-out Pyra volume. Downstream seeds are summarized by mean and sample SD (n=3). Baselines are single checkpoints with native postprocessing. Scores are descriptive. Bold indicates the highest displayed value in a column.}
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrrrrr}
+\hline
+Method & Protocol & ME2-10 PQ & ME2-10 mSA & ME2-10 Dice & Pyra PQ & Pyra mSA & Pyra Dice\\ \hline
+MitoNet-ZS & native & 0.1757 & 0.0854 & 0.4808 & 0.2252 & 0.1013 & 0.7406\\
+MitoNet-FT & native & 0.2172 & 0.1078 & 0.5485 & 0.1507 & 0.0585 & 0.7501\\
+uSAM2-AIS & native & 0.5461 & 0.3318 & 0.9063 & \textbf{0.3871} & \textbf{0.2278} & \textbf{0.8146}\\
+uSAM2-APG & native & 0.3781 & 0.1968 & 0.8569 & NA & NA & NA\\
+IB & R7-V0 & 0.6029 $\pm$ 0.0248 & 0.3870 $\pm$ 0.0247 & \textbf{0.9207 $\pm$ 0.0021} & 0.3339 $\pm$ 0.0111 & 0.1867 $\pm$ 0.0086 & 0.8000 $\pm$ 0.0017\\
+ZIB & R7-V0 & \textbf{0.6199 $\pm$ 0.0092} & \textbf{0.4050 $\pm$ 0.0117} & 0.9204 $\pm$ 0.0012 & 0.3496 $\pm$ 0.0128 & 0.1980 $\pm$ 0.0088 & 0.7999 $\pm$ 0.0006\\
+\hline\end{tabular}}
+\end{table*}

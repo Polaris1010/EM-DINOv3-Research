@@ -1,0 +1,427 @@
+file,line,text,sha
+wave_r11_seed17_1229/source/cem10.py,7,src=base.parent/'MitoNet/dataset/EMPIAR-11037/cem_mitolab',e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,8,m=json.loads((base/'cem_mitolab_three_20261118/manifest.json').read_text()),e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,9,groups=sorted(set(m['groups'])-set(m['validation'])),e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,25,mask=ids[bb]==k,e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,26,"d=nd.distance_transform_edt(np.pad(mask,1))[1:-1,1:-1]",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,28,"y[bb][mask]+=np.rint(4095*d[mask]/max(1,d.max())).astype('i2')",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,29,if d.max():assert (y[bb][mask]&4095).max()==4095,e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,34,"a,ids=[tifffile.imread(f/k/n) for k in ('images','masks')]",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,37,"x=F.interpolate(x,(160,192),mode='bilinear',align_corners=False)[0,0]",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,38,x=(x-x.mean())/x.std(unbiased=False).clamp_min(1e-6),e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,39,"ids=F.interpolate(torch.from_numpy(ids.astype('f4'))[None,None],(160,192),mode='nearest-exact')[0,0].numpy().astype('i4')",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,46,"def batch(i,b):",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,50,"data=torch.stack(data)[:,None,None].expand(-1,-1,80,-1,-1).contiguous()",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,53,v=torch.zeros_like(t),e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,54,"v[:,:,v.shape[2]//2]=F.interpolate(torch.stack(y).float()[:,None],v.shape[-2:],mode='nearest-exact').to(t.dtype)",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r11_seed17_1229/source/cem10.py,56,"return dict(data=data,target=targets,keys=keys)",e5827a28619b2a9e03bacfc68dd378a0bba4e2c46daead3a5f7bac7d82296b5b
+wave_r10_1228/source/cem10.py,7,src=base.parent/'MitoNet/dataset/EMPIAR-11037/cem_mitolab',d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,8,m=json.loads((base/'cem_mitolab_three_20261118/manifest.json').read_text()),d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,9,groups=sorted(set(m['groups'])-set(m['validation'])),d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,25,mask=ids[bb]==k,d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,26,"d=nd.distance_transform_edt(np.pad(mask,1))[1:-1,1:-1]",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,28,"y[bb][mask]+=np.rint(4095*d[mask]/max(1,d.max())).astype('i2')",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,29,if d.max():assert (y[bb][mask]&4095).max()==4095,d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,34,"a,ids=[tifffile.imread(f/k/n) for k in ('images','masks')]",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,37,"x=F.interpolate(x,(160,192),mode='bilinear',align_corners=False)[0,0]",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,38,x=(x-x.mean())/x.std(unbiased=False).clamp_min(1e-6),d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,39,"ids=F.interpolate(torch.from_numpy(ids.astype('f4'))[None,None],(160,192),mode='nearest-exact')[0,0].numpy().astype('i4')",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,46,"def batch(i,b):",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,50,"data=torch.stack(data)[:,None,None].expand(-1,-1,80,-1,-1).contiguous()",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,53,v=torch.zeros_like(t),d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,54,"v[:,:,v.shape[2]//2]=F.interpolate(torch.stack(y).float()[:,None],v.shape[-2:],mode='nearest-exact').to(t.dtype)",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+wave_r10_1228/source/cem10.py,56,"return dict(data=data,target=targets,keys=keys)",d7974de06051a932f4855a74e19542880493abeafa0112730ac5cfa81b42be23
+cem.py,7,src=base.parent/'MitoNet/dataset/EMPIAR-11037/cem_mitolab',682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,8,m=json.loads((base/'cem_mitolab_three_20261118/manifest.json').read_text()),682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,9,groups=sorted(set(m['groups'])-set(m['validation'])),682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,25,mask=ids[bb]==k,682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,26,"d=nd.distance_transform_edt(np.pad(mask,1))[1:-1,1:-1]",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,28,"y[bb][mask]+=np.rint(4095*d[mask]/max(1,d.max())).astype('i2')",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,29,if d.max():assert (y[bb][mask]&4095).max()==4095,682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,34,"a,ids=[tifffile.imread(f/k/n) for k in ('images','masks')]",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,37,"x=F.interpolate(x,(160,192),mode='bilinear',align_corners=False)[0,0]",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,38,x=(x-x.mean())/x.std(unbiased=False).clamp_min(1e-6),682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,39,"ids=F.interpolate(torch.from_numpy(ids.astype('f4'))[None,None],(160,192),mode='nearest-exact')[0,0].numpy().astype('i4')",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,43,"def batch(i,b):",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,46,"data=torch.stack(data)[:,None,None].expand(-1,-1,80,-1,-1).contiguous()",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,49,v=torch.zeros_like(t),682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,50,"v[:,:,v.shape[2]//2]=F.interpolate(torch.stack(y).float()[:,None],v.shape[-2:],mode='nearest-exact').to(t.dtype)",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,52,"return dict(data=data,target=targets,keys=keys)",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,56,"print(src,len(items),len(groups),'seed=20261015, 5000 draws without replacement')",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,57,(R/'cem_order.json').write_text(json.dumps([items[i] for i in order])),682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,61,"touch=np.zeros(a.shape,bool)",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,75,"b=batch(0,dict(data=torch.empty(2,1,80,160,192),target=[torch.empty(2,1,*s,dtype=torch.int16) for s in sizes]))",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,76,"outs=[torch.zeros(2,3,*s,requires_grad=True) for s in sizes]",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+cem.py,82,"print('Ignore noncenter gradient max=0; center BCD gradient nonzero',sizes.tolist(),float(loss.detach()))",682f2a90020c35acf61a33ec4ed46896177d496b8153f733ffb86d812a4d3bdb
+fusion_check.py,49,"parts.append(self.vit.get_intermediate_layers(t.repeat(1,3,1,1),n=[5,11,17,23]))",24a35742ef70fdf49267f66fc48783565abda6e7c5ba0c883a381136df05fcf4
+fusion_check.py,51,skips=list(self.cnn.encoder(x)),24a35742ef70fdf49267f66fc48783565abda6e7c5ba0c883a381136df05fcf4
+fusion_check.py,56,# Avoid FP16 underflow when the zero-initialized gates have just opened.,24a35742ef70fdf49267f66fc48783565abda6e7c5ba0c883a381136df05fcf4
+fusion_check.py,88,opt.zero_grad(set_to_none=True),24a35742ef70fdf49267f66fc48783565abda6e7c5ba0c883a381136df05fcf4
+fusion_check.py,100,"loss=F.cross_entropy(pred[0],b,ignore_index=3)",24a35742ef70fdf49267f66fc48783565abda6e7c5ba0c883a381136df05fcf4
+fusion_check.py,114,"(out/'PASS.json').write_text(json.dumps(dict(model=model,zero_gate_max_abs=diff,steps=records,peak_reserved=torch.cuda.max_memory_reserved()/2**30,trainable=sum(p.numel() for p in net.parameters() if p.requires_grad)),indent=2))",24a35742ef70fdf49267f66fc48783565abda6e7c5ba0c883a381136df05fcf4
+real_fusion.py,6,"src=src[:src.index('    coords=[]')]+'    coords=list(centers(self.cnn.encoder,skips))\n'+src[src.index('    # Avoid FP16'):]",cb5ec52dced57478e76561cb5a6f69e584871d8d7f9965be1510c3441dc9babc
+wave_r11_seed17_1229/source/train11.py,63,global mask8,bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,64,mask8=spec['mask'] and sample['domain']=='cem',bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,68,t.loss.raw8=[];t.loss.zero8=[],bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,78,"dump(out/'config.json',dict(config=spec,opt=conf,source=sha(Y/'source/patched/interfaces.py'),modules={n:getattr(sys.modules.get(n),'__file__',None) for n in ['interfaces','real_fusion','alignment','fusion_check','switches','pyra','cem']},generated=sha(Y/'source/patched'/(jid+'.py'))))",bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,79,mask8=False,bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,80,def mask_end8():,bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,81,global mask8,bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,82,mask8=False,bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,86,"torch.save(dict(config=spec,step=t.n,epoch=t.current_epoch,cem=t.n//4,py=random.getstate(),numpy=np.random.get_state(),cpu=torch.get_rng_state(),cuda=torch.cuda.get_rng_state(),scheduler=dict(formula='0.005*(1+cos(pi*i/9999))',index=t.n,epoch_state=t.lr_scheduler.state_dict() if hasattr(t.lr_scheduler,'state_dict') else vars(t.lr_scheduler).get('ctr')),lr=t.optimizer.param_groups[0]['lr'],next_index=t.n,trace=sha(out/'trace.jsonl')),out/f'rng_{t.n}.pt')",bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/train11.py,89,"import cem10 as cem,hashlib",bd27041e7e2992119cb87949216c736b89bac171b48334d350d7e5e219cd5d1c
+wave_r11_seed17_1229/source/loss10.py,5,"def touch(ids,v,cem):",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,6,out=torch.zeros_like(v),2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,7,"for axis in ([-2,-1] if cem else [-3,-2,-1]):",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,13,"def avg(x,mask):",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,14,return (mask*x).sum()/mask.sum().clamp_min(1),2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,24,"def calc(p,y,ok,ids,cem,level,peak,zib,hn=True,known=None):",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,30,zero=d.sum()*0.,2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,32,lt=lh=lp=zero,2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,37,"all_t=touch(ids,v,cem)",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,45,"if peak and not cem:lp,ncore,nmiss=corepen(d,t,ids,v)",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,46,if zib and cem:,2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,49,"masks=torch.stack([v&fg,v&~fg])",2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,50,n=masks.flatten(1).sum(1),2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r11_seed17_1229/source/loss10.py,52,base=(((err*wt*masks).flatten(1).sum(1)/n.clamp_min(1)).sum()/(n>0).sum().clamp_min(1)),2f25b9f8fb227d7583399a94db79f4e161171f37f1f00735ed52c716cbbe6e15
+wave_r10_1228/source/train10.py,65,global mask8,c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,66,mask8=spec['mask'] and sample['domain']=='cem',c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,70,t.loss.raw8=[];t.loss.zero8=[],c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,80,"dump(out/'config.json',dict(config=spec,opt=conf,source=sha(Y/'source/patched/interfaces.py'),modules={n:getattr(sys.modules.get(n),'__file__',None) for n in ['interfaces','real_fusion','alignment','fusion_check','switches','pyra','cem']},generated=sha(Y/'source/patched'/(jid+'.py'))))",c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,81,mask8=False,c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,82,def mask_end8():,c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,83,global mask8,c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,84,mask8=False,c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,88,"torch.save(dict(config=spec,step=t.n,epoch=t.current_epoch,cem=t.n//4,py=random.getstate(),numpy=np.random.get_state(),cpu=torch.get_rng_state(),cuda=torch.cuda.get_rng_state(),scheduler=dict(formula='0.005*(1+cos(pi*i/9999))',index=t.n,epoch_state=t.lr_scheduler.state_dict() if hasattr(t.lr_scheduler,'state_dict') else vars(t.lr_scheduler).get('ctr')),lr=t.optimizer.param_groups[0]['lr'],next_index=t.n,trace=sha(out/'trace.jsonl')),out/f'rng_{t.n}.pt')",c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+wave_r10_1228/source/train10.py,91,"import cem10 as cem,hashlib",c511e1bb3ad68c0839e13c9251409d0642aac9f87c8a58a0122b9a6caa3c7eb6
+r15_me2_mb1_full_0101/source/temrun.py,10,from border_gate import mask2,0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c
+r15_me2_mb1_full_0101/source/temrun.py,23,"im=np.pad(im,pad);a=np.zeros((3,*im.shape),'f');b=np.zeros(im.shape,'f')",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c
+r15_me2_mb1_full_0101/source/temrun.py,29,"for sl,val in zip(ss,v[:,:,40].float().cpu().numpy()):",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c
+r15_me2_mb1_full_0101/source/temrun.py,33,arr[0][mask2(x)]=0,0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c
+r15_me2_mb1_full_0101/source/temrun.py,53,return infer.mitonet(dict(checkpoint_path=str(B.parent/'v77_official_me2_cem/ft_best.pt'))),0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c
+r15_me2_mb1_full_0101/source/temrun.py,64,target=d/(k+'.npy'),0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c
+wave_r9_1227/source/patched/H-16.py,7,valid=[],77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,58,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,63,if mask8:,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,65,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,82,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,105,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,112,"def train_step(self,batch):",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,117,if (self.n+1)%4==0:,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,118,import cem,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,119,"batch=cem.batch(self.n//4,batch)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,121,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,124,res=super().train_step(batch),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,125,"sample.update(dynamics=self.last8,rawD=sum(self.loss.raw8)/sum(2**(-j) for j in range(len(self.loss.raw8))),Dout=self.loss.zero8)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,126,if mask8:assert self.loss.zero8 and max(self.loss.zero8)==0 and self.loss.parts[2]==0,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,127,mask_end8(),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,147,"def validation_step(self,batch):",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,150,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,163,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,200,# Ignore-only voxels must contribute exactly zero to all three heads.,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,202,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/H-16.py,213,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-15.py,7,valid=[],d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,58,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,63,if mask8:,d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,65,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,82,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,105,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,112,"def train_step(self,batch):",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,117,if (self.n+1)%4==0:,d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,118,import cem,d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,119,"batch=cem.batch(self.n//4,batch)",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,121,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,124,res=super().train_step(batch),d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,125,"sample.update(dynamics=self.last8,rawD=sum(self.loss.raw8)/sum(2**(-j) for j in range(len(self.loss.raw8))),Dout=self.loss.zero8)",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,126,if mask8:assert self.loss.zero8 and max(self.loss.zero8)==0 and self.loss.parts[2]==0,d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,127,mask_end8(),d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,147,"def validation_step(self,batch):",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,150,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,163,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,200,# Ignore-only voxels must contribute exactly zero to all three heads.,d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,202,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-15.py,213,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",d75c256546423f547ea9c29ca088656fa362ff91969115760c362297cf70d1dd
+wave_r9_1227/source/patched/PH-16.py,7,valid=[],77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,58,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,63,if mask8:,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,65,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,82,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,105,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,112,"def train_step(self,batch):",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,117,if (self.n+1)%4==0:,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,118,import cem,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,119,"batch=cem.batch(self.n//4,batch)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,121,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,124,res=super().train_step(batch),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,125,"sample.update(dynamics=self.last8,rawD=sum(self.loss.raw8)/sum(2**(-j) for j in range(len(self.loss.raw8))),Dout=self.loss.zero8)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,126,if mask8:assert self.loss.zero8 and max(self.loss.zero8)==0 and self.loss.parts[2]==0,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,127,mask_end8(),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,147,"def validation_step(self,batch):",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,150,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,163,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,200,# Ignore-only voxels must contribute exactly zero to all three heads.,77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,202,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r9_1227/source/patched/PH-16.py,213,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",77801e19a88463204d2073743869d291dae1d69d1d35d3d77845854ac4d0cfcc
+wave_r10_1228/source/patched/IB-15.py,7,valid=[],69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,64,c2=self.domain10=='cem',69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,92,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,115,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,122,"def train_step(self,batch):",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,127,if (self.n+1)%4==0:,69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,128,"batch=cem.batch(self.n//4,batch)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,129,"ids=torch.zeros_like(batch['target'][0][:,0])",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,130,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,131,self.loss.domain10='cem',69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,140,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,143,res=super().train_step(batch),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,146,mask_end8(),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,175,"def validation_step(self,batch):",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,179,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,192,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,229,# Ignore-only voxels must contribute exactly zero to all three heads.,69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,231,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-15.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/IB-16.py,7,valid=[],0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,64,c2=self.domain10=='cem',0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,92,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,115,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,122,"def train_step(self,batch):",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,127,if (self.n+1)%4==0:,0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,128,"batch=cem.batch(self.n//4,batch)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,129,"ids=torch.zeros_like(batch['target'][0][:,0])",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,130,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,131,self.loss.domain10='cem',0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,140,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,143,res=super().train_step(batch),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,146,mask_end8(),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,175,"def validation_step(self,batch):",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,179,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,192,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,229,# Ignore-only voxels must contribute exactly zero to all three heads.,0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,231,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/IB-16.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-15.py,7,valid=[],69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,64,c2=self.domain10=='cem',69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,92,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,115,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,122,"def train_step(self,batch):",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,127,if (self.n+1)%4==0:,69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,128,"batch=cem.batch(self.n//4,batch)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,129,"ids=torch.zeros_like(batch['target'][0][:,0])",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,130,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,131,self.loss.domain10='cem',69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,140,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,143,res=super().train_step(batch),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,146,mask_end8(),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,175,"def validation_step(self,batch):",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,179,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,192,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,229,# Ignore-only voxels must contribute exactly zero to all three heads.,69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,231,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-15.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/PIB-16.py,7,valid=[],0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,64,c2=self.domain10=='cem',0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,92,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,115,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,122,"def train_step(self,batch):",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,127,if (self.n+1)%4==0:,0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,128,"batch=cem.batch(self.n//4,batch)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,129,"ids=torch.zeros_like(batch['target'][0][:,0])",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,130,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,131,self.loss.domain10='cem',0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,140,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,143,res=super().train_step(batch),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,146,mask_end8(),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,175,"def validation_step(self,batch):",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,179,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,192,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,229,# Ignore-only voxels must contribute exactly zero to all three heads.,0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,231,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/PIB-16.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-15.py,7,valid=[],69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,64,c2=self.domain10=='cem',69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,92,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,115,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,122,"def train_step(self,batch):",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,127,if (self.n+1)%4==0:,69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,128,"batch=cem.batch(self.n//4,batch)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,129,"ids=torch.zeros_like(batch['target'][0][:,0])",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,130,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,131,self.loss.domain10='cem',69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,140,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,143,res=super().train_step(batch),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,146,mask_end8(),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,175,"def validation_step(self,batch):",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,179,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,192,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,229,# Ignore-only voxels must contribute exactly zero to all three heads.,69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,231,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-15.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",69cd2932d539315fbe849dfe8704d543a4078d26270f8451bddd9d83e0a3118b
+wave_r10_1228/source/patched/ZIB-16.py,7,valid=[],0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,64,c2=self.domain10=='cem',0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,92,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,115,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,122,"def train_step(self,batch):",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,127,if (self.n+1)%4==0:,0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,128,"batch=cem.batch(self.n//4,batch)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,129,"ids=torch.zeros_like(batch['target'][0][:,0])",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,130,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,131,self.loss.domain10='cem',0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,140,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,143,res=super().train_step(batch),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,146,mask_end8(),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,175,"def validation_step(self,batch):",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,179,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,192,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,229,# Ignore-only voxels must contribute exactly zero to all three heads.,0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,231,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r10_1228/source/patched/ZIB-16.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",0f98712f655eca6c00c05a76e0e956a61bbcbe4202293f9e26d73498befcd601
+wave_r11_seed17_1229/source/patched/H-17.py,7,valid=[],315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,64,c2=self.domain10=='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,76,"diag=torch.zeros(14,device=l.device)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,78,if mask8:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,81,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,100,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,123,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,130,"def train_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,135,if (self.n+1)%4==0:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,136,"batch=cem.batch(self.n//4,batch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,137,"ids=torch.zeros_like(batch['target'][0][:,0])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,138,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,139,self.loss.domain10='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,148,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,151,res=super().train_step(batch),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,152,if mask8:assert self.loss.zero8 and not any(self.loss.zero8),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,155,mask_end8(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,178,"def validation_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,182,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,195,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,232,# Ignore-only voxels must contribute exactly zero to all three heads.,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,234,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/H-17.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,7,valid=[],315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,64,c2=self.domain10=='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,76,"diag=torch.zeros(14,device=l.device)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,78,if mask8:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,81,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,100,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,123,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,130,"def train_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,135,if (self.n+1)%4==0:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,136,"batch=cem.batch(self.n//4,batch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,137,"ids=torch.zeros_like(batch['target'][0][:,0])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,138,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,139,self.loss.domain10='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,148,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,151,res=super().train_step(batch),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,152,if mask8:assert self.loss.zero8 and not any(self.loss.zero8),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,155,mask_end8(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,178,"def validation_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,182,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,195,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,232,# Ignore-only voxels must contribute exactly zero to all three heads.,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,234,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PH-17.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,7,valid=[],315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,64,c2=self.domain10=='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,76,"diag=torch.zeros(14,device=l.device)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,78,if mask8:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,81,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,100,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,123,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,130,"def train_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,135,if (self.n+1)%4==0:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,136,"batch=cem.batch(self.n//4,batch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,137,"ids=torch.zeros_like(batch['target'][0][:,0])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,138,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,139,self.loss.domain10='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,148,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,151,res=super().train_step(batch),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,152,if mask8:assert self.loss.zero8 and not any(self.loss.zero8),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,155,mask_end8(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,178,"def validation_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,182,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,195,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,232,# Ignore-only voxels must contribute exactly zero to all three heads.,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,234,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/IB-17.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,7,valid=[],315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,64,c2=self.domain10=='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,76,"diag=torch.zeros(14,device=l.device)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,78,if mask8:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,81,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,100,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,123,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,130,"def train_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,135,if (self.n+1)%4==0:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,136,"batch=cem.batch(self.n//4,batch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,137,"ids=torch.zeros_like(batch['target'][0][:,0])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,138,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,139,self.loss.domain10='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,148,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,151,res=super().train_step(batch),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,152,if mask8:assert self.loss.zero8 and not any(self.loss.zero8),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,155,mask_end8(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,178,"def validation_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,182,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,195,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,232,# Ignore-only voxels must contribute exactly zero to all three heads.,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,234,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/PIB-17.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,7,valid=[],315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,60,"bce=(a*F.binary_cross_entropy_with_logits(l[:,:2],y[:,:2],reduction='none')).sum(dims)/den",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,64,c2=self.domain10=='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,72,"known=torch.zeros_like(ok,dtype=torch.bool)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,73,"known[:,l.shape[2]//2]=F.interpolate(self.known10.float()[:,None],l.shape[-2:],mode='nearest-exact')[:,0].bool()",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,76,"diag=torch.zeros(14,device=l.device)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,78,if mask8:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,81,"l.register_hook(lambda g:self.zero8.append(float(g[:,2].abs().max())))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,100,for layer in f.out:layer.weight.zero_();layer.bias.zero_(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,123,for p in self.shadow.parameters():p.grad=torch.zeros_like(p),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,130,"def train_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,135,if (self.n+1)%4==0:,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,136,"batch=cem.batch(self.n//4,batch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,137,"ids=torch.zeros_like(batch['target'][0][:,0])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,138,"ids[:,ids.shape[1]//2]=torch.stack(cem._ids)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,139,self.loss.domain10='cem',315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,148,"sample=dict(domain='cem' if (self.n+1)%4==0 else 'me2',target=[digest(t) for t in batch['target']],source=list(map(str,batch.get('keys',[]))),scale=None,precision='bf16',lr=self.optimizer.param_groups[0]['lr'],epoch=self.current_epoch)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,151,res=super().train_step(batch),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,152,if mask8:assert self.loss.zero8 and not any(self.loss.zero8),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,155,mask_end8(),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,178,"def validation_step(self,batch):",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,182,"valid.append([digest(batch['data']),[digest(t) for t in batch['target']],list(map(str,batch.get('keys',[])))])",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,195,with (out/'validation.jsonl').open('a') as f:f.write(json.dumps(valid[-1])+'\n'),315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,232,# Ignore-only voxels must contribute exactly zero to all three heads.,315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,234,"small=torch.zeros(1,3,1,1,2,device='cuda',requires_grad=True)",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79
+wave_r11_seed17_1229/source/patched/ZIB-17.py,247,"(out/'pending.json').write_text(json.dumps(dict(arm=arm,valid=valid,finit=trainer.finit,actual=trainer.n,cnn=trainer.init_sha,sequence=hashlib.sha256(''.join(r['data_sha'] for r in log).encode()).hexdigest(),updates=len(log),last=log[-1],impact=impacts,seconds=time.time()-start,peak=torch.cuda.max_memory_reserved()/2**30,val=float(trainer.logger.my_fantastic_logging['val_losses'][-1])),indent=2))",315dbf1919409c5b36bec5c99783b1f0e54691dd203646e687d899f3bf55ef79

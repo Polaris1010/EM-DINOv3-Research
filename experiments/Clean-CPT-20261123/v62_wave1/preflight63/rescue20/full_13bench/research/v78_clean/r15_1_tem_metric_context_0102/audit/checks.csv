@@ -1,0 +1,43 @@
+item,observed,expected,unit,result
+signed published R15 files,126,126,keys,PASS
+frozen R15 manifest,3480,3480,keys,PASS
+verified R15,3479,3479,keys,PASS
+only missing R15 receipt,"[('uSAM2-APG', 'me2-pyra_test01')]","[('uSAM2-APG', 'me2-pyra_test01')]",keys,PASS
+f1/trace,15,15,keys,PASS
+f1/tensor_checks,2560,2560,keys,PASS
+f1/stage_hashes,256,256,keys,PASS
+f2/image_checks,100,100,keys,PASS
+f2/decode_audit,2800,2800,keys,PASS
+f3/unit_tests,12,12,keys,PASS
+f3/per_image,2800,2800,keys,PASS
+f3/slice_comparison,222,222,keys,PASS
+f3/m5_diagnostic,200,200,keys,PASS
+f3/paper_cells,42,42,keys,PASS
+f4/r15_recomputed,6944,6944,keys,PASS
+f4/manuscript_check,654,654,keys,PASS
+f4/extended_check,834,834,keys,PASS
+f4/text_checks,52,52,keys,PASS
+f4/release_sensitivity,628,628,keys,PASS
+f4/native_recovered,51,51,keys,PASS
+f6/tem_exposure,800,800,keys,PASS
+f5/per_plane,3960,3960,keys,PASS
+f5/planes,55,55,keys,PASS
+f5/pair_hashes,495,495,keys,PASS
+f5/gt_islands,55,55,keys,PASS
+f5/per_source,576,576,keys,PASS
+f5/per_seed,72,72,keys,PASS
+r15_recomputed nonmatches,0,0,keys,PASS
+manuscript_check nonmatches,0,0,keys,PASS
+extended_check nonmatches,0,0,keys,PASS
+text_checks nonmatches,0,0,keys,PASS
+TEM integer/dimension checks,True,True,keys,PASS
+R15 release TP difference,0,0,keys,PASS
+M1 vs M0,True,True,keys,PASS
+frozen protocol.yaml,00ecd0370abe4e81b7d6755af366b0a20be0d2a8f0a8e22a1a6f6faa3f16ef72,00ecd0370abe4e81b7d6755af366b0a20be0d2a8f0a8e22a1a6f6faa3f16ef72,sha256,PASS
+frozen planes.csv,6b7047b2764ab84d1ad4df4ebd17ecac61d97341b1bc65761965f6f5f82c5bef,6b7047b2764ab84d1ad4df4ebd17ecac61d97341b1bc65761965f6f5f82c5bef,sha256,PASS
+frozen cache_decisions.csv,600dadad085bdc74abe42fa3d0fb5ba088919b0c0ef09fc4a1f61c9faf777b9f,600dadad085bdc74abe42fa3d0fb5ba088919b0c0ef09fc4a1f61c9faf777b9f,sha256,PASS
+F5 pairs,495,495,keys,PASS
+F5 main scoring views,1980,1980,keys,PASS
+F5 GPU model accounting,9,9,keys,PASS
+no R15.1 .94 or .96 resource use,0,0,keys,PASS
+3d native M4 missing by design,18,18,keys,PASS

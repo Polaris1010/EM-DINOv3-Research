@@ -1,0 +1,9 @@
+stage,status,detail
+S0,PASS,"PH-15/16/17 10k and 9 paired controls, seed + CNN + paired hashes + SGD + 7500/2500 and no cap. 109 metadata rows."
+S1,PASS,Beta 3 full predictions plus one predeclared grey control. 144 transforms. 9 PNG files validated on node.
+S2,PASS,400 image keys. T4 NO_PIXEL_SIZE_METADATA. T0 partitions exactly equal to R15.
+S3,PASS,"8 3D MB-1 predictions. User PaperSpec on local Empanada, historical version identity unverified."
+S4,PASS,Five sensitivity variants plus wheel proxy. True historical scoring share unknown.
+S5,PASS,"495 cached pairs + 165 new pairs. 54 primary planes, three paired seeds."
+S6,PASS,"Checks from masks and integer tables and raw PH scoring receipts. No outcome-based changes. No training, pushes or previous-tree writes."
+S7,PASS,Checksum verification required before completion flag.

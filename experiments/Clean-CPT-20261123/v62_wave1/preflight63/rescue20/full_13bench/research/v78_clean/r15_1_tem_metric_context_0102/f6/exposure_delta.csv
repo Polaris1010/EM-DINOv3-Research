@@ -1,0 +1,9 @@
+method,n,unique,uid_match_Clean,uid_match_CEM_list,context,exposure,prior,source
+H,100,100,0,0,replicated_center,parent overlap UNKNOWN,historical external scores inspected,cem10.py:6-12; loader10.py:9-41; loss10.py:24+
+IB,100,100,0,0,replicated_center,parent overlap UNKNOWN,historical external scores inspected,cem10.py:6-12; loader10.py:9-41; loss10.py:24+
+MitoNet-FT,100,100,,,native_2d,parent overlap UNKNOWN,historical external scores inspected,baseline.py:15-29; ftmasked.py:67-100
+MitoNet-ZS,100,100,,,native_2d,parent overlap UNKNOWN,historical external scores inspected,MitoNet Table 1 and STAR Methods
+PIB,100,100,,0,replicated_center,parent overlap UNKNOWN,historical external scores inspected,cem10.py:6-12; loader10.py:9-41; loss10.py:24+
+ZIB,100,100,0,0,replicated_center,parent overlap UNKNOWN,historical external scores inspected,cem10.py:6-12; loader10.py:9-41; loss10.py:24+
+uSAM2-AIS,100,100,,,native_2d,parent overlap UNKNOWN,historical external scores inspected,generalist_loader.py:2958-3015;3653-3695
+uSAM2-APG,100,100,,,native_2d,parent overlap UNKNOWN,historical external scores inspected,generalist_loader.py:2958-3015;3653-3695

@@ -1,3 +1,4 @@
+- [2027-01-02 · R15–R15.2 results and MB-1 comparison](20270102_01_r15_mb1_comparison.md)
 - [2026-12-03 Clean-CPT 实验进度和统一归档](20261203_01_clean_cpt_results_archive.md)
 - [20261022_33_d12_three_seed_final_closeout.md](20261022_33_d12_three_seed_final_closeout.md)
 - [20261022_32_d12_gpu_distance_acceleration.md](20261022_32_d12_gpu_distance_acceleration.md)

@@ -1,0 +1,3 @@
+archive,checked,commit,count,bytes,remote
+R14,"git log -2 --format=%H, offline, local only",a7cd5e7ff360323347981e8b44a64facb473fdfc,26,1050261,False
+R15,"git log -2 --format=%H, offline, local only",4ee50da627b6d02f2115d0394ba8a5e0a7c0df7d,113,6949794,False

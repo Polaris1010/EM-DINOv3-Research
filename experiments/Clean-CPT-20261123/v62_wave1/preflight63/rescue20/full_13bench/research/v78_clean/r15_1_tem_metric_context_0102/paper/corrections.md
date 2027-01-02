@@ -1,0 +1,1 @@
+Use 0.52333 as the derived equal-weight mean of the six displayed MitoNet PQ values. Retain 0.43461 as the locally observed value. Retain the independent TEM image mean. Label the comparison as descriptive and disclose the native pipelines. Do not rank IB above AIS on ME2-8 or report a complete Pyra APG comparison from this snapshot. R15 figures and tables remain unchanged.

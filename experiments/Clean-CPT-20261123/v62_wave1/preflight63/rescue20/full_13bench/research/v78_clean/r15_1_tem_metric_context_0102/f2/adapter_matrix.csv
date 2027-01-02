@@ -1,0 +1,17 @@
+model,adapter,depth,center,augmentation,input,source,V15
+H-15,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+H-16,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+H-17,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+IB-15,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+IB-16,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+IB-17,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+MitoNet-FT,native_2d,1,0,False,"native, original polarity passed to wrapper",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+MitoNet-ZS,native_2d,1,0,False,"native, original polarity passed to wrapper",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+PIB-15,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+PIB-16,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+PIB-17,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+ZIB-15,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+ZIB-16,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+ZIB-17,replicated_center,80,40,False,"1ch + 3 replicated VFM channels, no resize",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+uSAM2-AIS,native_2d,1,0,False,"native, original polarity passed to wrapper",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE
+uSAM2-APG,native_2d,1,0,False,"native, original polarity passed to wrapper",0b92c7d30a3719e1170adc2e23f249439cd45c8e76c3a9c2385ccaf46049a79c,NOT_APPLICABLE

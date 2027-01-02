@@ -1,0 +1,109 @@
+paper,method,source,metric,published_pct,status,reason,url
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Beta,semantic IoU,92.8,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Beta,semantic IoU,80.2,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Beta,semantic IoU,88.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Beta,semantic IoU,64.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Beta,semantic IoU,89.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Beta,instance accuracy@50 Hungarian,16.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Beta,instance accuracy@50 Hungarian,35.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Beta,instance accuracy@50 Hungarian,54.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Beta,instance accuracy@50 Hungarian,8.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Beta,instance accuracy@50 Hungarian,34.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Jurkat,semantic IoU,84.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Jurkat,semantic IoU,78.1,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Jurkat,semantic IoU,76.1,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Jurkat,semantic IoU,77.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Jurkat,semantic IoU,77.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Jurkat,instance accuracy@50 Hungarian,59.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Jurkat,instance accuracy@50 Hungarian,44.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Jurkat,instance accuracy@50 Hungarian,52.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Jurkat,instance accuracy@50 Hungarian,30.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Jurkat,instance accuracy@50 Hungarian,34.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Macro,semantic IoU,89.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Macro,semantic IoU,74.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Macro,semantic IoU,87.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Macro,semantic IoU,78.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Macro,semantic IoU,87.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Macro,instance accuracy@50 Hungarian,30.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Macro,instance accuracy@50 Hungarian,30.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Macro,instance accuracy@50 Hungarian,43.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Macro,instance accuracy@50 Hungarian,16.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Macro,instance accuracy@50 Hungarian,40.2,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Mossy,semantic IoU,83.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Mossy,semantic IoU,40.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Mossy,semantic IoU,68.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Mossy,semantic IoU,89.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Mossy,semantic IoU,89.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Mossy,instance accuracy@50 Hungarian,6.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Mossy,instance accuracy@50 Hungarian,6.1,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Mossy,instance accuracy@50 Hungarian,27.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Mossy,instance accuracy@50 Hungarian,34.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Mossy,instance accuracy@50 Hungarian,36.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Podo,semantic IoU,90.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Podo,semantic IoU,91.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Podo,semantic IoU,91.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Podo,semantic IoU,87.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Podo,semantic IoU,91.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Podo,instance accuracy@50 Hungarian,27.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Podo,instance accuracy@50 Hungarian,35.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Podo,instance accuracy@50 Hungarian,58.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Podo,instance accuracy@50 Hungarian,25.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Podo,instance accuracy@50 Hungarian,39.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Pyra,semantic IoU,91.8,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Pyra,semantic IoU,90.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Pyra,semantic IoU,89.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Pyra,semantic IoU,89.2,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Pyra,semantic IoU,89.4,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Pyra,instance accuracy@50 Hungarian,16.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Pyra,instance accuracy@50 Hungarian,17.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Pyra,instance accuracy@50 Hungarian,23.2,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Pyra,instance accuracy@50 Hungarian,16.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Pyra,instance accuracy@50 Hungarian,18.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Sperm,semantic IoU,91.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Sperm,semantic IoU,85.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Sperm,semantic IoU,92.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Sperm,semantic IoU,86.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Sperm,semantic IoU,92.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Sperm,instance accuracy@50 Hungarian,60.8,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Sperm,instance accuracy@50 Hungarian,16.8,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Sperm,instance accuracy@50 Hungarian,63.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Sperm,instance accuracy@50 Hungarian,15.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Sperm,instance accuracy@50 Hungarian,34.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Stem,semantic IoU,71.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Stem,semantic IoU,67.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Stem,semantic IoU,72.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Stem,semantic IoU,71.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Stem,semantic IoU,79.8,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,ME2-Stem,instance accuracy@50 Hungarian,37.3,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,ME2-Stem,instance accuracy@50 Hungarian,31.8,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,ME2-Stem,instance accuracy@50 Hungarian,35.5,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,ME2-Stem,instance accuracy@50 Hungarian,25.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,ME2-Stem,instance accuracy@50 Hungarian,31.9,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,Average,semantic IoU,87.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,Average,semantic IoU,76.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,Average,semantic IoU,83.1,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,Average,semantic IoU,80.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,Average,semantic IoU,87.1,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,nnUNet-BC Scratch,Average,instance accuracy@50 Hungarian,32.0,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet ZS,Average,instance accuracy@50 Hungarian,27.2,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,MitoNet FT,Average,instance accuracy@50 Hungarian,44.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AMG,Average,instance accuracy@50 Hungarian,21.6,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+MitoEM 2.0 Table 4 p12,micro-SAM AIS FT,Average,instance accuracy@50 Hungarian,33.7,DIFFERENT_PROTOCOL,per-source recipe and official assignment not reproduced,https://doi.org/10.1038/s41597-026-07731-0
+micro-sam v2,uSAM2-AIS,ME2-11,PQ,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,ME2-11,Dice,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,ME2-11,mSA,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,MB-1-3D6,PQ,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,MB-1-3D6,Dice,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,MB-1-3D6,mSA,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,TEM-100,PQ,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,TEM-100,Dice,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-AIS,TEM-100,mSA,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,ME2-11,PQ,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,ME2-11,Dice,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,ME2-11,mSA,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,MB-1-3D6,PQ,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,MB-1-3D6,Dice,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,MB-1-3D6,mSA,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,TEM-100,PQ,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,TEM-100,Dice,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam
+micro-sam v2,uSAM2-APG,TEM-100,mSA,,NOT_REPORTED,no verified paper cell for the identical release and checkpoint,https://github.com/computational-cell-analytics/micro-sam

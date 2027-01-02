@@ -1,0 +1,13 @@
+test,PQ,pass_check
+exact,1,True
+split50,0.3333333333333333,True
+merge50,0.3333333333333333,True
+islands,1,True
+permutation,1,True
+emptyGT,0,True
+emptyP,0,True
+bothEmpty,,True
+zswitch,0,True
+ignore,1,True
+diag,0.3333333333333333,True
+macro vs pool,0.5 vs 0.4,True

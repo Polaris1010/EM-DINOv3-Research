@@ -1,0 +1,8 @@
+key,protocol,status
+M0,"R15 per-image native IDs, valid domain, integer 100*I>=threshold*U, max cardinality, tie via CSR, no size filtering, double-empty flagged NA",PASS TEM
+M1,"independent structured integer pairs, sorted disjoint matching, compare accepted IDs, ten thresholds in 5-point steps, mSA mean Jaccard of counts",PASS TEM
+M2,"H x W vs 1 x H x W, same plane, integer contingency and accepted pairs",PASS TEM
+M3,pool per-image counts and IoU sums after namespace-independent matching,DIAGNOSTIC
+M4,"mean of defined slices, same-ID and four-connected islands, empty planes counted separately",DIAGNOSTIC only where 3D partitions retained
+M5,"TEM threshold, max-sum vs max-cardinality vs greedy, epsilon and split4 sensitivity. Local wheel AP=TP/(TP+FP+FN), publication revision unknown. TEM has no ignore/crowd, edge or size exclusion. Original IDs preserved; 4-connected split is a partition change.",APPROX
+M6,author mask + original scorer unavailable,NOT_RECONSTRUCTIBLE

@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\centering\scriptsize
+\caption{Full-volume scores. Downstream seeds are summarized by mean and sample SD (n=3). Baselines are single checkpoints with native postprocessing. Scores are descriptive. Bold indicates the highest displayed value in a column.}
+\resizebox{\textwidth}{!}{\begin{tabular}{llrrrrrrrrr}
+\hline
+Method & Protocol & ME2-11 PQ & ME2-11 mSA & ME2-11 Dice & ME2-8 PQ & ME2-8 mSA & ME2-8 Dice & MB-1-3D6 PQ & MB-1-3D6 mSA & MB-1-3D6 Dice\\ \hline
+MitoNet-ZS & native & 0.1802 & 0.0868 & 0.5044 & 0.2374 & 0.1167 & 0.6240 & 0.4346 & 0.2634 & 0.6723\\
+MitoNet-FT & native & 0.2112 & 0.1033 & 0.5668 & 0.1840 & 0.0852 & 0.5308 & 0.0999 & 0.0347 & 0.2600\\
+uSAM2-AIS & native & 0.5317 & 0.3223 & 0.8979 & 0.5616 & 0.3463 & 0.8970 & 0.3985 & 0.2721 & 0.6372\\
+uSAM2-APG & native & NA & NA & NA & NA & NA & NA & 0.4356 & 0.3006 & 0.6351\\
+IB & R7-V0 & 0.5784 $\pm$ 0.0234 & 0.3688 $\pm$ 0.0231 & \textbf{0.9097 $\pm$ 0.0019} & 0.5611 $\pm$ 0.0180 & 0.3533 $\pm$ 0.0174 & \textbf{0.9005 $\pm$ 0.0015} & 0.5214 $\pm$ 0.0037 & 0.3434 $\pm$ 0.0079 & \textbf{0.7865 $\pm$ 0.0039}\\
+ZIB & R7-V0 & \textbf{0.5953 $\pm$ 0.0092} & \textbf{0.3862 $\pm$ 0.0112} & 0.9094 $\pm$ 0.0012 & \textbf{0.5740 $\pm$ 0.0068} & \textbf{0.3663 $\pm$ 0.0078} & 0.9001 $\pm$ 0.0008 & \textbf{0.5227 $\pm$ 0.0140} & \textbf{0.3455 $\pm$ 0.0168} & 0.7857 $\pm$ 0.0056\\
+\hline\end{tabular}}
+\end{table*}

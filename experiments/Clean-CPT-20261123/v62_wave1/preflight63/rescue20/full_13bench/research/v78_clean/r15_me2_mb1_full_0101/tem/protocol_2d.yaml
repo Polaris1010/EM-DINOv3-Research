@@ -1,0 +1,20 @@
+release: EMPIAR-10982
+inputs: tem/infer.csv
+images: 100
+grid: YX native uint8, full field, no inter-image context
+weights: audit/weights.json
+ours: replicated_center
+normalization: unmasked ZScoreNormalization (per image float32, subtract mean then divide by max(std,1e-8), constant maps to zero), no fictitious spacing
+context: same image repeated 80 times, use only output index 40, no Z voting
+tiling: R11 starts along XY, minimum 160x192 zero padding after normalization, no XY scale, batch 2 autocast BF16, Gaussian blend FP32 center logits then sigmoid; R11 mask2 on raw B support only
+decode: 8-connected B>.85 C<.50 D>.25, >=20 px, R7 union with B>.90 C<.20 D>.20 changes ID only, B>.50 support, -D terrain, final four-connectivity per ID, V0 only
+MitoNet-ZS: native_2d existing Engine2d v1 panoptic retained (protocol and weight hashes required)
+MitoNet-FT: native_2d same Engine2d configuration and historical FT weights
+MitoNet-config: MB1_protocol.json mitonet_engine_parameters native scale 1, no TTA
+uSAM2-AIS: native_2d hvit_s_em_mito micro_sam 1.7.5 AIS defaults
+uSAM2-APG: native_2d hvit_s_em_mito micro_sam 1.7.5 APG defaults
+state: reset each image, no prompts or tracking
+matching: R14 global sparse threshold >=50 through 95 by 5, maximum cardinality tie at 50, one image per score
+empty: nonempty GT with no prediction zero PQ/mSA/Dice, SQ undefined; empty GT with predictions zero, both empty or empty valid mask NA and flagged
+V15: NOT_APPLICABLE
+aggregate: 100 independent images equally weighted; no incomplete group renormalization; All7=(sum of six volume scores + TEM100)/7

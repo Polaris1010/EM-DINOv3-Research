@@ -1,0 +1,13 @@
+source,url,evidence,checked,checked_r151,limit
+ME2,https://www.nature.com/articles/s41597-026-07731-0,subset provenance; Pyra derives from Wei,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+release,https://github.com/pliu-ai/MitoEM2.0,local metadata.zip case manifest & hashes override generic totals,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+MitoNet,https://doi.org/10.1016/j.cels.2022.12.006,"Table 1, STAR methods, public benchmark holdout",2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+MB1,https://www.ebi.ac.uk/empiar/EMPIAR-10982/,6 volumes plus TEM,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+MitoNet-v1,https://zenodo.org/records/6327742,release reference; actual file hash local,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+CEM1.5M,https://www.ebi.ac.uk/empiar/EMPIAR-11035/,identifier cross-reference,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+CEM-MitoLab,https://www.ebi.ac.uk/empiar/EMPIAR-11037/,identifier cross-reference,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+micro,https://computational-cell-analytics.github.io/micro-sam/micro_sam/v2/datasets/generalist_loader.html,"local 1.7.5 lines 2958,2997,3011,3653; loader scope only",2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+APG,https://computational-cell-analytics.github.io/micro-sam/micro_sam/v2/automatic_prompt_generation.html,local 1.7.5 automatic_prompt_generation,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+AIS,https://computational-cell-analytics.github.io/micro-sam/micro_sam/v2/automatic_segmentation.html,local 1.7.5 automatic_segmentation,2027-01-01,2027-01-02,"protocol or provenance evidence, no guarantee of image-level exclusion"
+CEM exposure check,https://www.ebi.ac.uk/empiar/EMPIAR-11037/,"R11 cem10.py:7-13 and 10k trace metadata, not image reads",,2027-01-02,Identifier screen only
+MitoNet model release,https://zenodo.org/records/6861565,"v1 distribution, not a byte identity certificate for the article",,2027-01-02,

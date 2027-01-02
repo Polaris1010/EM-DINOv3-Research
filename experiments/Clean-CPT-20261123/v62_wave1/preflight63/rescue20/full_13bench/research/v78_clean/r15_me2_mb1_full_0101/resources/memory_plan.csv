@@ -1,0 +1,13 @@
+method,phase,shape,dtype,copies,GiB,peak_budget_GiB,notes
+APG,all,500x4096x4096,uint8,1,7.8125,278,raw mapped
+APG,tiles,8x768x768,mixed,1,20,278,native 4x512x512 halo 2x128x128 one worker plus overhead
+APG,stitch,500x4096x4096,uint64,1,62.5,278,output maintained through relabel
+APG,global relabel,500x4096x4096,uint64,3,187.5,278,projected + cast + sequential; runtime trace required
+APG,final,500x4096x4096,uint32,1,31.25,278,after stitch
+BCD,forward,938x2849x2849,float32,3,85.09,190,rolling blend disk
+BCD,native,500x4096x4096,float32,3,93.75,190,interpolation in 8 slice slabs
+BCD,watershed,502x4098x4098,float64+int32+int8,1,102.1,260,plus strong markers and native BCD mapped
+TEM,forward,80x160x192,float32,2,0.019,36,one image at a time
+APG,halo store,8000x8x768x768,uint64,1,281.25,,M1 omitted from initial peak estimate. Local uint64 halo store retained through multicut and relabel in bioimage_py 0.2.2. M2 maps only this store.
+APG,M1 upper estimate,8000x8x768x768,uint64,1,559.25,,"Conservative envelope counting fully touched pages; observations in trace, not actual peak."
+APG,M2 store,8000x8x768x768,uint64,1,281.25,,Local disk mapping only. Native auto slabs and ordering retained. File pages count toward pressure.

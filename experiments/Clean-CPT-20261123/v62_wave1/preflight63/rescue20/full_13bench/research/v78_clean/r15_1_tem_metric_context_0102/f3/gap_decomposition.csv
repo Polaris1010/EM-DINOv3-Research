@@ -1,0 +1,3 @@
+group,P,L,gap_pp,verified_O_L_pp,remaining_P_O_pp,unattributed_total_pp,dimension_effect_pp,pool_sensitivity_pp,status
+TEM,0.67,0.5691935103331246,10.080648966687544,,,10.080648966687544,0,-4.119309292572682,"O UNKNOWN, do not subtract sensitivities"
+MB-1-3D6,0.5233333333333333,0.434609242948212,8.87240903851213,,,8.87240903851213,,,"O UNKNOWN, do not subtract sensitivities"

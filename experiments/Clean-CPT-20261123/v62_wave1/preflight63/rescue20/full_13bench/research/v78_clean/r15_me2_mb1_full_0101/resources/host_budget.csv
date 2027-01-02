@@ -1,0 +1,63 @@
+t,state,node,host,time,available,A,safe,cpu,groups,free,local,io,env,reserve,atomic
+a,READ,99,HOST,1798813704.0120354,495.1287155151367,495.1287155151367,285.6511820279635,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '13144064', '0', '15839232'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '254626078720', '0', '532862312448'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '372298670080', '0', '533441024000'], '/sys/fs/cgroup/memory': ['9223372036854771712', '370156306432', '0', '535632134144']}",192403.9921875,2702.2286491394043,"some avg10=5.63 avg60=2.52 avg300=1.86 total=43137843150
+full avg10=5.63 avg60=2.52 avg300=1.86 total=43085463372
+0.07 0.19 0.20 1/2283 1549000","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  639G  2.7T  20% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=42147,mountproto=tcp,local_lock=all,addr=HOST",v77relay,0
+b,READ,99,HOST,1798813717.6932766,495.1364974975586,495.1364974975586,285.65567163320685,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '14299136', '0', '27459584'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '254626689024', '0', '532862312448'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '372299280384', '0', '533441024000'], '/sys/fs/cgroup/memory': ['9223372036854771712', '370156306432', '0', '535632134144']}",192398.12109375,2702.2286491394043,"some avg10=3.91 avg60=2.97 avg300=2.00 total=43138160850
+full avg10=3.91 avg60=2.97 avg300=2.00 total=43085780963
+0.05 0.18 0.19 1/2285 1549027","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  639G  2.7T  20% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=42147,mountproto=tcp,local_lock=all,addr=HOST",v77relay,0
+a,READ,97,HOST,1798813703.7668488,492.66378021240234,492.66378021240234,284.22910396869366,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '10452992', '0', '30871552'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '225190932480', '0', '510817349632'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '423129772032', '0', '529631895552'], '/sys/fs/cgroup/memory': ['9223372036854771712', '423308877824', '0', '535012839424']}",192403.9921875,3069.6545219421387,"some avg10=0.08 avg60=0.18 avg300=0.29 total=170036996208
+full avg10=0.08 avg60=0.18 avg300=0.29 total=169631785374
+0.30 0.31 0.48 1/2154 3955862","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  272G  3.0T   9% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=45371,mountproto=tcp,local_lock=all,addr=HOST",,0
+b,READ,97,HOST,1798813717.7123144,492.66271591186523,492.66271591186523,284.228489949153,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '11952128', '0', '30871552'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '225192292352', '0', '510817349632'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '423131152384', '0', '529631895552'], '/sys/fs/cgroup/memory': ['9223372036854771712', '423310393344', '0', '535012839424']}",192398.12109375,3069.6545219421387,"some avg10=1.76 avg60=0.93 avg300=0.46 total=170037122222
+full avg10=1.76 avg60=0.93 avg300=0.46 total=169631911388
+0.23 0.30 0.47 1/2155 3955894","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  272G  3.0T   9% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=45371,mountproto=tcp,local_lock=all,addr=HOST",,0
+a,READ,98,HOST,1798813703.7672808,492.40805435180664,492.40805435180664,284.08156981835,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '12238848', '0', '30621696'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '228331184128', '0', '466086805504'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '332959027200', '0', '488410824704'], '/sys/fs/cgroup/memory': ['9223372036854771712', '374126981120', '0', '535546339328']}",192403.9921875,2829.8313331604004,"some avg10=2.53 avg60=0.45 avg300=0.09 total=72067964359
+full avg10=2.53 avg60=0.45 avg300=0.09 total=71856653593
+0.18 0.28 0.27 1/2037 3175393","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  512G  2.8T  16% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=45446,mountproto=tcp,local_lock=all,addr=HOST",,1
+b,READ,98,HOST,1798813717.7095678,492.4179573059082,492.4179573059082,284.0872830611009,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '14143488', '0', '30621696'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '228333088768', '0', '466086805504'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '332960931840', '0', '488410824704'], '/sys/fs/cgroup/memory': ['9223372036854771712', '374126145536', '0', '535546339328']}",192398.12109375,2829.8313331604004,"some avg10=1.38 avg60=0.73 avg300=0.18 total=72067965216
+full avg10=1.38 avg60=0.73 avg300=0.18 total=71856654451
+0.14 0.27 0.26 1/2038 3175428","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  512G  2.8T  16% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=45446,mountproto=tcp,local_lock=all,addr=HOST",,0
+,SKIPPED: trusted SSH host mapping not verified,91,,,,,,,,,,,,,
+,SKIPPED: trusted SSH host mapping not verified,92,,,,,,,,,,,,,
+a,READ,94,HOST,1798813703.7672286,494.8649215698242,494.8649215698242,285.4989932133601,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '11915264', '0', '34938880'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '429966516224', '0', '500164739072'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '453606072320', '0', '524888227840'], '/sys/fs/cgroup/memory': ['9223372036854771712', '470242574336', '0', '535734784000']}",192403.9921875,3076.6983909606934,"some avg10=2.17 avg60=0.39 avg300=0.08 total=62091724045
+full avg10=2.17 avg60=0.39 avg300=0.08 total=62000670889
+0.46 0.59 0.39 1/2003 3694169","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  265G  3.1T   8% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=45121,mountproto=tcp,local_lock=all,addr=HOST",v77relay,0
+b,READ,94,HOST,1798813717.7139187,494.8675346374512,494.8675346374512,285.5005007523757,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '12902400', '0', '34938880'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '429967446016', '0', '500164739072'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '453607002112', '0', '524888227840'], '/sys/fs/cgroup/memory': ['9223372036854771712', '470241996800', '0', '535734784000']}",192398.12109375,3076.6983909606934,"some avg10=1.36 avg60=0.68 avg300=0.16 total=62091764774
+full avg10=1.36 avg60=0.68 avg300=0.16 total=62000711619
+0.44 0.57 0.39 1/2004 3694210","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  265G  3.1T   8% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=45121,mountproto=tcp,local_lock=all,addr=HOST",v77relay,0
+a,READ,95,HOST,1798813704.2195258,473.99254608154297,473.99254608154297,273.4572381239671,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '20697088', '0', '20697088'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '2020958208', '0', '455369936896'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '522343133184', '0', '533353963520'], '/sys/fs/cgroup/memory': ['9223372036854771712', '511031898112', '0', '535635058688']}",192403.9921875,93.9099235534668,"some avg10=22.40 avg60=20.21 avg300=19.64 total=260266167632
+full avg10=22.37 avg60=20.16 avg300=19.61 total=255053736048
+8.03 7.11 7.48 7/3264 1181324","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  3.2T   94G  98% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=42043,mountproto=tcp,local_lock=all,addr=HOST",,0
+b,READ,95,HOST,1798813719.1527305,471.11198806762695,471.11198806762695,271.79537773132324,112,"{'/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '21704704', '0', '36945920'], '/sys/fs/cgroup/memory/user.slice/REDACTED': ['9223372036854771712', '2005417984', '0', '455369936896'], '/sys/fs/cgroup/memory/user.slice': ['9223372036854771712', '523941150720', '0', '533353963520'], '/sys/fs/cgroup/memory': ['9223372036854771712', '512854769664', '0', '535635058688']}",192397.52734375,93.9099235534668,"some avg10=21.60 avg60=20.56 avg300=19.75 total=260269380898
+full avg10=21.52 avg60=20.50 avg300=19.71 total=255056935658
+8.41 7.23 7.51 7/3321 1181524","Filesystem           Type  Size  Used Avail Use% Mounted on
+/dev/nvme0n1         ext4  3.5T  3.2T   94G  98% /opt
+HOST:/users nfs   1.3P  1.1P  188T  86% PROJECT_MOUNT
+rw,relatime,vers=3,rsize=1048576,wsize=1048576,namlen=255,hard,nolock,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=HOST,mountvers=3,mountport=42043,mountproto=tcp,local_lock=all,addr=HOST",,0
